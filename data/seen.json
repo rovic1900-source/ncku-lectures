@@ -32424,5 +32424,31 @@
 "found": "2026-11-28",
 "pub": null,
 "v": 2
+},
+"https://mse.ncku.edu.tw/p/406-1234-308781,r4151.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "材料科學及工程學系",
+"url": "https://mse.ncku.edu.tw/p/406-1234-308781,r4151.php?Lang=zh-tw",
+"title": "115學年材料系-第十三週 專題研討課程 演講公告 (115年11月30日)",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": "民國 115年 11月 30日(一) 時間：15:20-17:10 地點：成功大學44101協勝發講堂主講人: 劉恒睿 副教授 服務機關:國立中興大學材料科學與工程學系 題目：Surface Electrostatic Engineering of Transition-Metal Compounds for Mechanically Driven Catalysis 內容摘要：Mechanica",
+"date": "2026-11-30",
+"start": [
+15,
+20
+],
+"end": [
+17,
+10
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-11-29",
+"pub": "2026-11-29",
+"v": 2
 }
 }
