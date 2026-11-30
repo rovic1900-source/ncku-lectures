@@ -32516,5 +32516,279 @@
 },
 "https://neuro-med.ncku.edu.tw/p/406-1131-309042,r11.php?Lang=zh-tw": {
 "lecture": false
+},
+"https://his.ncku.edu.tw/p/406-1226-309084,r4046.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://earth.ncku.edu.tw/p/406-1134-309067,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://earth.ncku.edu.tw/p/406-1134-309067,r3285.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.phys.ncku.edu.tw/colloquia-detail/944/": {
+"lecture": true,
+"unit": "物理學系",
+"url": "https://www.phys.ncku.edu.tw/colloquia-detail/944/",
+"title": "115學年上學期碩博班專題討論(2026 Fall Colloquium) Unveiling Magnetic Coils Surrounding the Outflow Gas of a Newborn Star 演講者 : Dr. Tao-Chung Ching (慶道冲)  -   (中央研究員天文所 Institute of Astronomy and Astrophysics, Academia Sinica) 演講地點 : 理學教學新大樓物理系1F 36102教室 2026 / 12 / 04 14:10",
+"topic": null,
+"speaker": "Dr. Tao-Chung Ching (慶道冲) - (中央研究員天文所 Institute of Astronomy and Astrophysics, Academia Sinica)",
+"place": "理學教學新大樓物理系1F 36102教室",
+"time_raw": "2026 / 12 / 04",
+"date": "2026-12-04",
+"start": [
+14,
+10
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-01",
+"pub": null,
+"v": 2
+},
+"https://www.phys.ncku.edu.tw/colloquia-detail/946/": {
+"lecture": true,
+"unit": "物理學系",
+"url": "https://www.phys.ncku.edu.tw/colloquia-detail/946/",
+"title": "115學年上學期碩博班專題討論(2026 Fall Colloquium) TBA 演講者 : Prof. Akito Daido  -   (Kyoto University, Japan) 演講地點 : 理學教學新大樓物理系1F 36102教室 2026 / 12 / 11 14:10",
+"topic": null,
+"speaker": "Prof. Akito Daido - (Kyoto University, Japan)",
+"place": "理學教學新大樓物理系1F 36102教室",
+"time_raw": "2026 / 12 / 11",
+"date": "2026-12-11",
+"start": [
+14,
+10
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-01",
+"pub": null,
+"v": 2
+},
+"https://www.phys.ncku.edu.tw/colloquia-detail/948/": {
+"lecture": true,
+"unit": "物理學系",
+"url": "https://www.phys.ncku.edu.tw/colloquia-detail/948/",
+"title": "115學年上學期碩博班專題討論(2026 Fall Colloquium) TBA 演講者 : Prof. Chih-Wei Luo (羅志偉 特聘教授)  -   (國立陽明交通大學電子物理學系 Department of Electrophysics, National Yang Ming Chiao Tung University) 演講地點 : 理學教學新大樓物理系1F 36102教室 2026 / 12 / 18 14:10",
+"topic": null,
+"speaker": "Prof. Chih-Wei Luo (羅志偉 特聘教授) - (國立陽明交通大學電子物理學系 Department of Electrophysics, National Yang Ming Chiao Tung University)",
+"place": "理學教學新大樓物理系1F 36102教室",
+"time_raw": "2026 / 12 / 18",
+"date": "2026-12-18",
+"start": [
+14,
+10
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-01",
+"pub": null,
+"v": 2
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4188&index=1": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4183&index=2": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4122&index=3": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4115&index=4": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4106&index=5": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4046&index=6": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4034&index=7": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4030&index=8": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4019&index=9": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4014&index=10": {
+"lecture": false
+},
+"https://www.phys.ncku.edu.tw/colloquia-detail/950/": {
+"lecture": true,
+"unit": "物理學系",
+"url": "https://www.phys.ncku.edu.tw/colloquia-detail/950/",
+"title": "前沿量子科技研究中心量子資訊專題演講 Complete characterisation of quantum resources by work extraction 演講者 : 謝忠耘  博士   (英國布里斯托爾大學物理系) 演講地點 : 理學教學新大樓物理系1F 36173教室 2026 / 12 / 21 12:10",
+"topic": null,
+"speaker": "謝忠耘 博士 (英國布里斯托爾大學物理系)",
+"place": "理學教學新大樓物理系1F 36173教室",
+"time_raw": "2026 / 12 / 21",
+"date": "2026-12-21",
+"start": [
+12,
+10
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-01",
+"pub": null,
+"v": 2
+},
+"https://mp.ncku.edu.tw/115-%e5%ad%b8%e5%b9%b4%e5%ba%a6%e4%b8%8a%e5%ad%b8%e6%9c%9f-%e5%91%82%e6%b3%b0%e8%8f%af%e5%9c%98%e9%ab%94%e7%b2%be%e7%a5%9e%e7%8d%8e/": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-289884,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-289884,r3716.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://emgp.ncku.edu.tw/p/406-1164-280542,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.arch.ncku.edu.tw/": {
+"lecture": false
+},
+"https://www.arch.ncku.edu.tw/cht/article/news.html": {
+"lecture": false
+},
+"https://www.arch.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=1946&index=5": {
+"lecture": false
+},
+"https://www.arch.ncku.edu.tw/cht/article/lectures-events.html": {
+"lecture": false
+},
+"https://www.up.ncku.edu.tw/115-11-30-01/": {
+"lecture": false
+},
+"https://med.ncku.edu.tw/p/406-1015-309096,r11.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-309096,r11.php?Lang=zh-tw",
+"title": "【醫學院特別演講】115.12.11 (五) 郭宗杰院士 - Green and Interpretable AI for Medical Applications",
+"topic": null,
+"speaker": null,
+"place": "醫學院4F大會議室",
+"time_raw": "115.12.11（五）",
+"date": "2026-12-11",
+"start": [
+14,
+0
+],
+"end": [
+15,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-01",
+"pub": "2026-11-30",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-309096,r2837.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-309096,r2837.php?Lang=zh-tw",
+"title": "【醫學院特別演講】115.12.11 (五) 郭宗杰院士 - Green and Interpretable AI for Medical Applications",
+"topic": null,
+"speaker": null,
+"place": "醫學院4F大會議室",
+"time_raw": "115.12.11（五）",
+"date": "2026-12-11",
+"start": [
+14,
+0
+],
+"end": [
+15,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-01",
+"pub": "2026-11-30",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-309096,r2041.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-309096,r2041.php?Lang=zh-tw",
+"title": "【醫學院特別演講】115.12.11 (五) 郭宗杰院士 - Green and Interpretable AI for Medical Applications",
+"topic": null,
+"speaker": null,
+"place": "醫學院4F大會議室",
+"time_raw": "115.12.11（五）",
+"date": "2026-12-11",
+"start": [
+14,
+0
+],
+"end": [
+15,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-01",
+"pub": "2026-11-30",
+"v": 2
+},
+"https://nursing.ncku.edu.tw/p/406-1106-309068,r988.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://behmed.ncku.edu.tw/p/406-1167-309062,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pt.ncku.edu.tw/p/406-1178-309070,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pt.ncku.edu.tw/p/406-1178-309070,r2872.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ais2m.ncku.edu.tw/?action=news&id=2640": {
+"lecture": true,
+"unit": "智慧半導體及永續製造學院",
+"url": "https://ais2m.ncku.edu.tw/?action=news&id=2640",
+"title": "【演講資訊】Metaoptics: Shaping Light for Emerging Photonic Technologies",
+"topic": null,
+"speaker": "Prof. Jaime Gómez Rivas, Chair of Surface Photonics in the department of Applied Physics, Eindhoven University of Technology (TU/e)",
+"place": "成功校區綜合大樓光電系4樓48424室",
+"time_raw": "2026年12月8日(二)10:00-11:00",
+"date": "2026-12-08",
+"start": [
+10,
+0
+],
+"end": [
+11,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-01",
+"pub": null,
+"v": 2
 }
 }
