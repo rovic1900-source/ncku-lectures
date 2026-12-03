@@ -33796,5 +33796,629 @@
 },
 "https://iog.ncku.edu.tw/p/405-1169-309179,c23041.php?Lang=zh-tw": {
 "lecture": false
+},
+"https://twl.ncku.edu.tw/p/406-1143-309243,r668.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "臺灣文學系",
+"url": "https://twl.ncku.edu.tw/p/406-1143-309243,r668.php?Lang=zh-tw",
+"title": "【台語講座】傳湠台語文：當代推廣實驗 ，2026年12月10日(四)上午10:00",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-10",
+"start": [
+10,
+0
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": null,
+"v": 2
+},
+"https://twl.ncku.edu.tw/p/406-1143-309214,r668.php?Lang=zh-tw": {
+"lecture": false,
+"reason": "no date"
+},
+"https://twl.ncku.edu.tw/p/406-1143-309243,r3545.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "臺灣文學系",
+"url": "https://twl.ncku.edu.tw/p/406-1143-309243,r3545.php?Lang=zh-tw",
+"title": "【台語講座】傳湠台語文：當代推廣實驗 ，2026年12月10日(四)上午10:00",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-10",
+"start": [
+10,
+0
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": null,
+"v": 2
+},
+"https://twl.ncku.edu.tw/p/406-1143-309214,r3545.php?Lang=zh-tw": {
+"lecture": false,
+"reason": "no date"
+},
+"https://archaeology.ncku.edu.tw/p/406-1208-309242,r3912.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://flld.ncku.edu.tw/p/406-1165-309209,r2588.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://twl.ncku.edu.tw/p/405-1143-309243,c10439.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "臺灣文學系",
+"url": "https://twl.ncku.edu.tw/p/405-1143-309243,c10439.php?Lang=zh-tw",
+"title": "【台語講座】傳湠台語文：當代推廣實驗 ，2026年12月10日(四)上午10:00",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-10",
+"start": [
+10,
+0
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": null,
+"v": 2
+},
+"https://flld.ncku.edu.tw/p/405-1165-309209,c22490.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://twl.ncku.edu.tw/p/405-1143-309214,c10439.php?Lang=zh-tw": {
+"lecture": false,
+"reason": "no date"
+},
+"https://chinese.ncku.edu.tw/p/406-1142-309232,r1186.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://chinese.ncku.edu.tw/p/406-1142-309246,r1185.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "中國文學系",
+"url": "https://chinese.ncku.edu.tw/p/406-1142-309246,r1185.php?Lang=zh-tw",
+"title": "115-1博士論文公開演講",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-14",
+"start": [
+15,
+20
+],
+"end": [
+17,
+10
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": "2026-12-03",
+"v": 2
+},
+"https://twl.ncku.edu.tw/p/405-1143-309243,c10443.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "臺灣文學系",
+"url": "https://twl.ncku.edu.tw/p/405-1143-309243,c10443.php?Lang=zh-tw",
+"title": "【台語講座】傳湠台語文：當代推廣實驗 ，2026年12月10日(四)上午10:00",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-10",
+"start": [
+10,
+0
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": "2026-12-03",
+"v": 2
+},
+"https://twl.ncku.edu.tw/p/405-1143-309214,c10443.php?Lang=zh-tw": {
+"lecture": false,
+"reason": "no date"
+},
+"https://chinese.ncku.edu.tw/p/405-1142-309246,c10333.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "中國文學系",
+"url": "https://chinese.ncku.edu.tw/p/405-1142-309246,c10333.php?Lang=zh-tw",
+"title": "115-1博士論文公開演講",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-14",
+"start": [
+15,
+20
+],
+"end": [
+17,
+10
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": null,
+"v": 2
+},
+"https://chinese.ncku.edu.tw/p/405-1142-309232,c10333.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.phys.ncku.edu.tw/colloquia-detail/1002/": {
+"lecture": true,
+"unit": "物理學系",
+"url": "https://www.phys.ncku.edu.tw/colloquia-detail/1002/",
+"title": "其他演講 【專題演講】Evidence for a charged vortex lattice in an exciton superfluid 演講者 : Dr. Ryan Lee  -   (Princeton University, USA) 演講地點 : 理學教學新大樓物理系1F 36173教室 2027 / 01 / 05 15:30",
+"topic": null,
+"speaker": "Dr. Ryan Lee - (Princeton University, USA)",
+"place": "理學教學新大樓物理系1F 36173教室",
+"time_raw": "2027 / 01 / 05",
+"date": "2027-01-05",
+"start": [
+15,
+30
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": null,
+"v": 2
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=778&index=1": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=775&index=2": {
+"lecture": true,
+"unit": "IMBA",
+"url": "https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=775&index=2",
+"title": "演講活動｜林欽和副教授專題演講",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-11-24",
+"start": null,
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": "2026-11-24",
+"v": 2
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=773&index=3": {
+"lecture": true,
+"unit": "IMBA",
+"url": "https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=773&index=3",
+"title": "【專題演講公告】:Trade Sanctions and the Margins of International Trade",
+"topic": null,
+"speaker": null,
+"place": "Building of Management, Room 62201 (2nd Floor)",
+"time_raw": null,
+"date": "2026-11-17",
+"start": [
+14,
+0
+],
+"end": [
+16,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": "2026-11-17",
+"v": 2
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=771&index=4": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=770&index=5": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=766&index=6": {
+"lecture": true,
+"unit": "IMBA",
+"url": "https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=766&index=6",
+"title": "【專題演講公告】: Complex and Critical: AI Delegation in Supplier Selection",
+"topic": "Complex and Critical: AI Delegation in Supplier Selection",
+"speaker": null,
+"place": "62201教室",
+"time_raw": "2026年10月16日（星期五）14:00–16:00",
+"date": "2026-10-16",
+"start": [
+14,
+0
+],
+"end": [
+16,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": "2026-10-06",
+"v": 2
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=654&index=7": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=764&index=8": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=763&index=9": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=758&index=10": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-309240,r4071.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-309241,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-309240,r4073.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://geomatics.ncku.edu.tw/p/406-1225-309253,r11.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "測量及空間資訊學系",
+"url": "https://geomatics.ncku.edu.tw/p/406-1225-309253,r11.php?Lang=zh-tw",
+"title": "【學程資訊】國立成功大學防災科技管理學分學程暨12/8學程說明會",
+"topic": null,
+"speaker": "都市計畫學系顧嘉安副教授（115學年度學程執行長）",
+"place": "自強校區化學工程學系館1樓柏林講堂（93152室）",
+"time_raw": "115年12月8日（二）",
+"date": "2026-12-08",
+"start": [
+15,
+20
+],
+"end": [
+16,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": null,
+"v": 2
+},
+"https://geomatics.ncku.edu.tw/p/406-1225-309253,r3942.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "測量及空間資訊學系",
+"url": "https://geomatics.ncku.edu.tw/p/406-1225-309253,r3942.php?Lang=zh-tw",
+"title": "【學程資訊】國立成功大學防災科技管理學分學程暨12/8學程說明會",
+"topic": null,
+"speaker": "都市計畫學系顧嘉安副教授（115學年度學程執行長）",
+"place": "自強校區化學工程學系館1樓柏林講堂（93152室）",
+"time_raw": "115年12月8日（二）",
+"date": "2026-12-08",
+"start": [
+15,
+20
+],
+"end": [
+16,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": null,
+"v": 2
+},
+"https://geomatics.ncku.edu.tw/p/406-1225-309253,r3943.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "測量及空間資訊學系",
+"url": "https://geomatics.ncku.edu.tw/p/406-1225-309253,r3943.php?Lang=zh-tw",
+"title": "【學程資訊】國立成功大學防災科技管理學分學程暨12/8學程說明會",
+"topic": null,
+"speaker": "都市計畫學系顧嘉安副教授（115學年度學程執行長）",
+"place": "自強校區化學工程學系館1樓柏林講堂（93152室）",
+"time_raw": "115年12月8日（二）",
+"date": "2026-12-08",
+"start": [
+15,
+20
+],
+"end": [
+16,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": null,
+"v": 2
+},
+"https://geomatics.ncku.edu.tw/p/406-1225-309253,r3946.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "測量及空間資訊學系",
+"url": "https://geomatics.ncku.edu.tw/p/406-1225-309253,r3946.php?Lang=zh-tw",
+"title": "【學程資訊】國立成功大學防災科技管理學分學程暨12/8學程說明會",
+"topic": null,
+"speaker": "都市計畫學系顧嘉安副教授（115學年度學程執行長）",
+"place": "自強校區化學工程學系館1樓柏林講堂（93152室）",
+"time_raw": "115年12月8日（二）",
+"date": "2026-12-08",
+"start": [
+15,
+20
+],
+"end": [
+16,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": null,
+"v": 2
+},
+"https://www.polsci.ncku.edu.tw/news_detail.asp?pid=4&nid=763": {
+"lecture": false
+},
+"https://www.polsci.ncku.edu.tw/news_detail.asp?nid=763": {
+"lecture": false
+},
+"https://www.polsci.ncku.edu.tw/news_detail.asp?nid=762": {
+"lecture": true,
+"unit": "政治學系",
+"url": "https://www.polsci.ncku.edu.tw/news_detail.asp?nid=762",
+"title": ">國立成功大學政治學系AI應用工作坊",
+"topic": "AI在公務與政治資料上的應用與分析",
+"speaker": null,
+"place": "力行校區社會科學院大樓南棟3樓社科院80301電腦教室",
+"time_raw": "2026年12月18日（星期五）14：00-17：00",
+"date": "2026-12-18",
+"start": [
+14,
+0
+],
+"end": [
+17,
+0
+],
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…樓南棟3樓社科院80301電腦教室 報名連結 歡迎大家踴躍報名參加，增進AI技能…"
+],
+"found": "2026-12-03",
+"pub": null,
+"v": 2
+},
+"https://cpd.ncku.edu.tw/p/406-1021-309201,r3277.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://cpd.ncku.edu.tw/p/406-1021-309201,r3273.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://cpd.ncku.edu.tw/p/405-1021-309201,c28375.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://itps.ncku.edu.tw/p/406-1148-309230,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://itps.ncku.edu.tw/p/406-1148-309230,r2767.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://itps.ncku.edu.tw/p/405-1148-309230,c82.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://dbbs.ncku.edu.tw/p/406-1153-309234,r1757.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://dbbs.ncku.edu.tw/p/406-1153-309236,r3582.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://biochem.ncku.edu.tw/p/406-1117-309215,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://micimmun.ncku.edu.tw/p/406-1119-199307,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://med.ncku.edu.tw/p/406-1015-309259,r11.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-309259,r11.php?Lang=zh-tw",
+"title": "2026/12/19 (Sat) 10:00-16:00，NCKU x Fulbright「EMI教師增能一日工作坊」- It takes a village (Deadline 23:50, Dec. 17, 2026)",
+"topic": null,
+"speaker": null,
+"place": "成杏校區 醫學院2樓201教室、203教室",
+"time_raw": "2026/12/19(六) 10:00-16:00",
+"date": "2026-12-19",
+"start": [
+10,
+0
+],
+"end": [
+16,
+0
+],
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…ll EMI community. 報名網址：https://activity.…"
+],
+"found": "2026-12-03",
+"pub": "2026-12-03",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-309219,r11.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-309219,r11.php?Lang=zh-tw",
+"title": "【醫學院聯合演講】115.12.18 (五) Alan Po - Advancing Urolithiasis Care: From Clinical Metabolic Strategies to NaDC1-Targeted Therapies",
+"topic": "Advancing Urolithiasis Care: From Clinical Metabolic Strategies to NaDC1-Targeted Therapies",
+"speaker": null,
+"place": "醫學院生醫卓群大樓鳳杯講堂",
+"time_raw": "115.12.18",
+"date": "2026-12-18",
+"start": [
+8,
+0
+],
+"end": [
+9,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": "2026-12-03",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-309259,r2837.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-309259,r2837.php?Lang=zh-tw",
+"title": "2026/12/19 (Sat) 10:00-16:00，NCKU x Fulbright「EMI教師增能一日工作坊」- It takes a village (Deadline 23:50, Dec. 17, 2026)",
+"topic": null,
+"speaker": null,
+"place": "成杏校區 醫學院2樓201教室、203教室",
+"time_raw": "2026/12/19(六) 10:00-16:00",
+"date": "2026-12-19",
+"start": [
+10,
+0
+],
+"end": [
+16,
+0
+],
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…ll EMI community. 報名網址：https://activity.…"
+],
+"found": "2026-12-03",
+"pub": "2026-12-03",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-309219,r2837.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-309219,r2837.php?Lang=zh-tw",
+"title": "【醫學院聯合演講】115.12.18 (五) Alan Po - Advancing Urolithiasis Care: From Clinical Metabolic Strategies to NaDC1-Targeted Therapies",
+"topic": "Advancing Urolithiasis Care: From Clinical Metabolic Strategies to NaDC1-Targeted Therapies",
+"speaker": null,
+"place": "醫學院生醫卓群大樓鳳杯講堂",
+"time_raw": "115.12.18",
+"date": "2026-12-18",
+"start": [
+8,
+0
+],
+"end": [
+9,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": "2026-12-03",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-309212,r2837.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://med.ncku.edu.tw/p/406-1015-309219,r2041.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-309219,r2041.php?Lang=zh-tw",
+"title": "【醫學院聯合演講】115.12.18 (五) Alan Po - Advancing Urolithiasis Care: From Clinical Metabolic Strategies to NaDC1-Targeted Therapies",
+"topic": "Advancing Urolithiasis Care: From Clinical Metabolic Strategies to NaDC1-Targeted Therapies",
+"speaker": null,
+"place": "醫學院生醫卓群大樓鳳杯講堂",
+"time_raw": "115.12.18",
+"date": "2026-12-18",
+"start": [
+8,
+0
+],
+"end": [
+9,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-03",
+"pub": "2026-12-03",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-309212,r2041.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pharmacy.ncku.edu.tw/p/406-1125-265454,r1664.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://web.hyd.ncku.edu.tw/?p=19083": {
+"lecture": false
+},
+"https://imm-med.ncku.edu.tw/p/406-1173-309213,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://computing.ncku.edu.tw/p/406-1138-219651,r272.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://computing.ncku.edu.tw/p/406-1138-219651,r269.php?Lang=zh-tw": {
+"lecture": false
 }
 }
