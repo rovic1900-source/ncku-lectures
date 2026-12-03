@@ -11881,32 +11881,6 @@
 "https://dfsr.ncku.edu.tw/p/406-1228-303106,r11.php?Lang=zh-tw": {
 "lecture": false
 },
-"https://imm-med.ncku.edu.tw/p/412-1173-23244.php?Lang=zh-tw": {
-"lecture": true,
-"unit": "分子醫學研究所",
-"url": "https://imm-med.ncku.edu.tw/p/412-1173-23244.php?Lang=zh-tw",
-"title": "生涯講座系列",
-"topic": null,
-"speaker": null,
-"place": null,
-"time_raw": null,
-"date": "2026-08-05",
-"start": [
-12,
-10
-],
-"end": [
-14,
-0
-],
-"tags": [
-"未註明"
-],
-"notes": [],
-"found": "2026-11-03",
-"pub": null,
-"v": 2
-},
 "https://imm-med.ncku.edu.tw/p/412-1173-31940.php?Lang=zh-tw": {
 "lecture": false
 },
@@ -34419,6 +34393,153 @@
 "lecture": false
 },
 "https://computing.ncku.edu.tw/p/406-1138-219651,r269.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://science.ncku.edu.tw/p/406-1016-309263,r668.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "理學院",
+"url": "https://science.ncku.edu.tw/p/406-1016-309263,r668.php?Lang=zh-tw",
+"title": "【通識認證講座】2026諾貝爾物理&化學專題演講",
+"topic": "【2026 年諾貝爾物理學獎：難以捉摸的微中子與 IceCube 實驗】",
+"speaker": "物理系陳泉宏教授",
+"place": "成功大學理學教學大樓1F 36102教室",
+"time_raw": "12/17(四) 17：30～19：30，入場時間：17：00",
+"date": "2026-12-17",
+"start": [
+17,
+30
+],
+"end": [
+19,
+30
+],
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…理學教學大樓1F 36102教室 ｜報名連結：https://activity.…"
+],
+"found": "2026-12-04",
+"pub": "2026-12-03",
+"v": 2
+},
+"https://science.ncku.edu.tw/p/406-1016-309263,r2342.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "理學院",
+"url": "https://science.ncku.edu.tw/p/406-1016-309263,r2342.php?Lang=zh-tw",
+"title": "【通識認證講座】2026諾貝爾物理&化學專題演講",
+"topic": "【2026 年諾貝爾物理學獎：難以捉摸的微中子與 IceCube 實驗】",
+"speaker": "物理系陳泉宏教授",
+"place": "成功大學理學教學大樓1F 36102教室",
+"time_raw": "12/17(四) 17：30～19：30，入場時間：17：00",
+"date": "2026-12-17",
+"start": [
+17,
+30
+],
+"end": [
+19,
+30
+],
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…理學教學大樓1F 36102教室 ｜報名連結：https://activity.…"
+],
+"found": "2026-12-04",
+"pub": "2026-12-03",
+"v": 2
+},
+"https://civil.ncku.edu.tw/p/406-1232-309274,r4071.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-309274,r4192.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/13644": {
+"lecture": false
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/13643": {
+"lecture": true,
+"unit": "資訊工程學系",
+"url": "https://www.csie.ncku.edu.tw/zh-hant/news/13643",
+"title": "恭喜!!大學部同學Hsuan-Yi Lee、Yu-Jen Lin、Cheng-Yan Yeh參加NeurIPS 2026 Workshop獲獎!",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-03",
+"start": [
+17,
+29
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-04",
+"pub": "2026-12-03",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-309267,r11.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-309267,r11.php?Lang=zh-tw",
+"title": "2026/12/19 (Sat) 13:00-16:00，NCKU x Fulbright「多元EMI學生活動工作坊」- EMI Class Practice (Deadline 23:50, Dec. 17, 2026)",
+"topic": null,
+"speaker": null,
+"place": "成杏校區 醫學院2樓201教室、203教室",
+"time_raw": "2026/12/19(六) 13:00-16:00",
+"date": "2026-12-19",
+"start": [
+13,
+0
+],
+"end": [
+16,
+0
+],
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…udents in Taiwan. 報名網址： https://activity…"
+],
+"found": "2026-12-04",
+"pub": "2026-12-03",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-309267,r2837.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-309267,r2837.php?Lang=zh-tw",
+"title": "2026/12/19 (Sat) 13:00-16:00，NCKU x Fulbright「多元EMI學生活動工作坊」- EMI Class Practice (Deadline 23:50, Dec. 17, 2026)",
+"topic": null,
+"speaker": null,
+"place": "成杏校區 醫學院2樓201教室、203教室",
+"time_raw": "2026/12/19(六) 13:00-16:00",
+"date": "2026-12-19",
+"start": [
+13,
+0
+],
+"end": [
+16,
+0
+],
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…udents in Taiwan. 報名網址： https://activity…"
+],
+"found": "2026-12-04",
+"pub": "2026-12-03",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-309266,r2837.php?Lang=zh-tw": {
 "lecture": false
 }
 }
