@@ -35192,5 +35192,31 @@
 "found": "2026-12-04",
 "pub": "2026-12-04",
 "v": 2
+},
+"https://mse.ncku.edu.tw/p/406-1234-309326,r4151.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "材料科學及工程學系",
+"url": "https://mse.ncku.edu.tw/p/406-1234-309326,r4151.php?Lang=zh-tw",
+"title": "115學年材料系-第十四週 專題研討課程 演講公告 (115年12月07日)",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-07",
+"start": [
+15,
+20
+],
+"end": [
+17,
+10
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-04",
+"pub": "2026-12-04",
+"v": 2
 }
 }
