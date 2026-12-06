@@ -23117,31 +23117,6 @@
 "https://www.up.ncku.edu.tw/115-07-31-01/": {
 "lecture": false
 },
-"https://www.up.ncku.edu.tw/005-07-09-01/": {
-"lecture": true,
-"unit": "都市計劃學系",
-"url": "https://www.up.ncku.edu.tw/005-07-09-01/",
-"title": "【座談會】氣候變遷因應法與國土計畫法之對話",
-"topic": null,
-"speaker": null,
-"place": "國立成功大學都市計劃學系2樓PIC教室",
-"time_raw": "2026.08.07（五）14:00－16:00",
-"date": "2026-08-07",
-"start": [
-14,
-0
-],
-"end": null,
-"tags": [
-"需報名"
-],
-"notes": [
-"報名：…功大學都市計劃學系2樓PIC教室 ◆報名連結：https://reurl.cc/…"
-],
-"found": "2026-11-04",
-"pub": "2026-07-09",
-"v": 2
-},
 "https://www.up.ncku.edu.tw/115-06-18-01/": {
 "lecture": false
 },
@@ -35218,5 +35193,8 @@
 "found": "2026-12-04",
 "pub": "2026-12-04",
 "v": 2
+},
+"https://pharmacy.ncku.edu.tw/p/406-1125-265153,r1664.php?Lang=zh-tw": {
+"lecture": false
 }
 }
