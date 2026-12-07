@@ -35196,5 +35196,34 @@
 },
 "https://pharmacy.ncku.edu.tw/p/406-1125-265153,r1664.php?Lang=zh-tw": {
 "lecture": false
+},
+"https://www.phys.ncku.edu.tw/colloquia-detail/1005/": {
+"lecture": true,
+"unit": "物理學系",
+"url": "https://www.phys.ncku.edu.tw/colloquia-detail/1005/",
+"title": "博士候選人公開演講 Quantum Nonlocal Correlations: Structure, Certification, Classical Simulation, and Transitivity 演講者 : Kai-Siang Chen  PhD candidate   (Deprtment of Physics) 演講地點 : 理學教學新大樓 2F 前沿量子中心演講廳 2026 / 12 / 17 15:00",
+"topic": null,
+"speaker": "Kai-Siang Chen PhD candidate (Deprtment of Physics)",
+"place": "理學教學新大樓 2F 前沿量子中心演講廳",
+"time_raw": "2026 / 12 / 17",
+"date": "2026-12-17",
+"start": [
+15,
+0
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-07",
+"pub": null,
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-309212,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://behmed.ncku.edu.tw/p/406-1167-309344,r11.php?Lang=zh-tw": {
+"lecture": false
 }
 }
