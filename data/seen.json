@@ -35414,5 +35414,294 @@
 },
 "https://web.hyd.ncku.edu.tw/?p=19164": {
 "lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-309438,r3765.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-309380,r3765.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-309438,r3750.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://chinese.ncku.edu.tw/p/406-1142-309413,r2076.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-309380,r3750.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://management.ncku.edu.tw/p/406-1017-309420,r2378.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://management.ncku.edu.tw/p/406-1017-309420,r2376.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iim.ncku.edu.tw/p/406-1138-309443,r2182.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.phys.ncku.edu.tw/colloquia-detail/1006/": {
+"lecture": true,
+"unit": "物理學系",
+"url": "https://www.phys.ncku.edu.tw/colloquia-detail/1006/",
+"title": "博士候選人公開演講 Physics-Informed Neural Networks for Adsorption-Based Sensors and Nano-Interface Analysis 演講者 : Liu, Hua-Hsing  PhD candidate   (Department of Physics) 演講地點 : 理學教學新大樓物理系 5F 36567會議室 2027 / 01 / 07 10:30",
+"topic": null,
+"speaker": "Liu, Hua-Hsing PhD candidate (Department of Physics)",
+"place": "理學教學新大樓物理系 5F 36567會議室",
+"time_raw": "2027 / 01 / 07",
+"date": "2027-01-07",
+"start": [
+10,
+30
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-08",
+"pub": null,
+"v": 2
+},
+"https://iim.ncku.edu.tw/p/406-1138-309443,r2130.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iim.ncku.edu.tw/p/406-1138-309443,r2133.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iim.ncku.edu.tw/p/405-1138-309443,c19379.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://eng.ncku.edu.tw/p/403-1014-2656-1.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mp.ncku.edu.tw/%e7%ac%ac%e5%8d%81%e4%b8%80%e5%b1%86%e7%ac%ac%e4%ba%94%e6%ac%a1%e8%91%a3%e4%ba%8b%e6%9c%83%e8%ad%b0/": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-309424,r4071.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-309424,r4192.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-309416,r4149.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://geomatics.ncku.edu.tw/p/406-1225-309415,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://geomatics.ncku.edu.tw/p/406-1225-309415,r3936.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ime.ee.ncku.edu.tw/announcement_content.php?ann_id=4545": {
+"lecture": false
+},
+"https://ime.ee.ncku.edu.tw/announcement_content.php?ann_id=4544": {
+"lecture": false
+},
+"https://ime.ee.ncku.edu.tw/announcement_content.php?ann_id=4543": {
+"lecture": false
+},
+"https://ime.ee.ncku.edu.tw/announcement_content.php?ann_id=4542": {
+"lecture": false
+},
+"https://ime.ee.ncku.edu.tw/announcement_content.php?ann_id=4541": {
+"lecture": false
+},
+"https://ime.ee.ncku.edu.tw/announcement_content.php?ann_id=4540": {
+"lecture": false
+},
+"https://www.ee.ncku.edu.tw/announcement_content.php?ann_id=4545": {
+"lecture": false
+},
+"https://www.ee.ncku.edu.tw/announcement_content.php?ann_id=4544": {
+"lecture": false
+},
+"https://www.ee.ncku.edu.tw/announcement_content.php?ann_id=4543": {
+"lecture": false
+},
+"https://www.ee.ncku.edu.tw/announcement_content.php?ann_id=4542": {
+"lecture": false
+},
+"https://www.ee.ncku.edu.tw/announcement_content.php?ann_id=4541": {
+"lecture": false
+},
+"https://ice.ee.ncku.edu.tw/announcement_content.php?ann_id=4545": {
+"lecture": false
+},
+"https://ice.ee.ncku.edu.tw/announcement_content.php?ann_id=4544": {
+"lecture": false
+},
+"https://ice.ee.ncku.edu.tw/announcement_content.php?ann_id=4543": {
+"lecture": false
+},
+"https://ice.ee.ncku.edu.tw/announcement_content.php?ann_id=4542": {
+"lecture": false
+},
+"https://ice.ee.ncku.edu.tw/announcement_content.php?ann_id=4541": {
+"lecture": false
+},
+"https://ice.ee.ncku.edu.tw/announcement_content.php?ann_id=4540": {
+"lecture": false
+},
+"https://nice.ee.ncku.edu.tw/announcement_content.php?ann_id=4545": {
+"lecture": false
+},
+"https://nice.ee.ncku.edu.tw/announcement_content.php?ann_id=4544": {
+"lecture": false
+},
+"https://nice.ee.ncku.edu.tw/announcement_content.php?ann_id=4543": {
+"lecture": false
+},
+"https://nice.ee.ncku.edu.tw/announcement_content.php?ann_id=4542": {
+"lecture": false
+},
+"https://nice.ee.ncku.edu.tw/announcement_content.php?ann_id=4541": {
+"lecture": false
+},
+"https://nice.ee.ncku.edu.tw/announcement_content.php?ann_id=4540": {
+"lecture": false
+},
+"https://csi.ee.ncku.edu.tw/announcement_content.php?ann_id=4545": {
+"lecture": false
+},
+"https://csi.ee.ncku.edu.tw/announcement_content.php?ann_id=4544": {
+"lecture": false
+},
+"https://csi.ee.ncku.edu.tw/announcement_content.php?ann_id=4543": {
+"lecture": false
+},
+"https://csi.ee.ncku.edu.tw/announcement_content.php?ann_id=4542": {
+"lecture": false
+},
+"https://csi.ee.ncku.edu.tw/announcement_content.php?ann_id=4541": {
+"lecture": false
+},
+"https://csi.ee.ncku.edu.tw/announcement_content.php?ann_id=4540": {
+"lecture": false
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/13646": {
+"lecture": false
+},
+"https://technoart.ncku.edu.tw/p/406-1157-309384,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://cpd.ncku.edu.tw/p/406-1021-309414,r3277.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://psychology.ncku.edu.tw/p/406-1235-309427,r4189.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "心理學系",
+"url": "https://psychology.ncku.edu.tw/p/406-1235-309427,r4189.php?Lang=zh-tw",
+"title": "【演講公告】12/11(五) 13:00 司法 X 犯罪 X 心理學家：司法與犯罪心理學家生涯指引（講者：戴伸峰教授）",
+"topic": "司法 X 犯罪 X 心理學家：司法與犯罪心理學家生涯指引",
+"speaker": "戴伸峰 教授（中正大學犯罪防治學系暨研究所）",
+"place": "成大社會科學院南棟2樓80201",
+"time_raw": "2026年12月11日（星期五）13:00–15:00",
+"date": "2026-12-11",
+"start": [
+13,
+0
+],
+"end": [
+15,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-08",
+"pub": null,
+"v": 2
+},
+"https://cpd.ncku.edu.tw/p/406-1021-309414,r3278.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://web1.iotma.ncku.edu.tw/?m=202612": {
+"lecture": false
+},
+"https://web1.iotma.ncku.edu.tw/?p=1862": {
+"lecture": false
+},
+"https://web1.iotma.ncku.edu.tw/?p=1859": {
+"lecture": false
+},
+"https://psychology.ncku.edu.tw/p/405-1235-309427,c32496.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "心理學系",
+"url": "https://psychology.ncku.edu.tw/p/405-1235-309427,c32496.php?Lang=zh-tw",
+"title": "【演講公告】12/11(五) 13:00 司法 X 犯罪 X 心理學家：司法與犯罪心理學家生涯指引（講者：戴伸峰教授）",
+"topic": "司法 X 犯罪 X 心理學家：司法與犯罪心理學家生涯指引",
+"speaker": "戴伸峰 教授（中正大學犯罪防治學系暨研究所）",
+"place": "成大社會科學院南棟2樓80201",
+"time_raw": "2026年12月11日（星期五）13:00–15:00",
+"date": "2026-12-11",
+"start": [
+13,
+0
+],
+"end": [
+15,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-08",
+"pub": "2026-12-08",
+"v": 2
+},
+"https://hsm.ncku.edu.tw/p/412-1199-27347.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://neuro-med.ncku.edu.tw/p/406-1131-309386,r2003.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://nursing.ncku.edu.tw/p/406-1106-309381,r988.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mt.ncku.edu.tw/p/406-1151-309429,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://web.hyd.ncku.edu.tw/?p=19214": {
+"lecture": false
+},
+"https://web.hyd.ncku.edu.tw/?p=19218": {
+"lecture": false
+},
+"https://ahs.ncku.edu.tw/p/406-1129-309408,r1793.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ahs.ncku.edu.tw/p/406-1129-309408,r2310.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ahs.ncku.edu.tw/p/406-1129-309408,r2320.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://cge.ncku.edu.tw/p/406-1007-309388,r3941.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "通識教育中心",
+"url": "https://cge.ncku.edu.tw/p/406-1007-309388,r3941.php?Lang=zh-tw",
+"title": "◆通識教育中心AI系列講座◆ 2026-12-23(三) 18:30 善用手上的通識學分，迎戰您的 AI 人生 許瑞麟 教授/中心主任 主講",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-23",
+"start": [
+18,
+30
+],
+"end": null,
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…X 通識教育中心AI系列講座 ► 報名連結 | 通識教育中心AI系列講座 即日…"
+],
+"found": "2026-12-08",
+"pub": "2026-12-08",
+"v": 2
 }
 }
