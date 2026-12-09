@@ -35880,5 +35880,148 @@
 },
 "https://psychology.ncku.edu.tw/p/405-1235-309459,c32500.php?Lang=zh-tw": {
 "lecture": false
+},
+"https://chinese.ncku.edu.tw/p/406-1142-309460,r2076.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.phys.ncku.edu.tw/news-detail/1240/": {
+"lecture": false
+},
+"https://bme.ncku.edu.tw/p/406-1101-309503,r2350.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://bme.ncku.edu.tw/p/406-1101-309503,r668.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-309470,r4099.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://sname.ncku.edu.tw/115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e7%ac%ac2%e5%ad%b8%e6%9c%9f%e7%b3%bb%e7%b5%b1%e7%b3%bbcoursera%e5%b8%b3%e8%99%9f%e7%94%b3%e8%ab%8b%e7%99%bb%e8%a8%98/": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-309470,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.law.ncku.edu.tw/news_detail.asp?pid=&nid=947": {
+"lecture": true,
+"unit": "法律學系",
+"url": "https://www.law.ncku.edu.tw/news_detail.asp?pid=&nid=947",
+"title": "【成法30｜學術活動】2026（第31屆）台灣醫法醫政論壇（台南場）暨成大法律系30周年誌慶論壇",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-13",
+"start": [
+9,
+0
+],
+"end": null,
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…分（09:30－12:30）。 📩 報名方式 報名連結：https://www.…"
+],
+"found": "2026-12-09",
+"pub": null,
+"v": 2
+},
+"https://www.law.ncku.edu.tw/news_detail.asp?nid=947": {
+"lecture": true,
+"unit": "法律學系",
+"url": "https://www.law.ncku.edu.tw/news_detail.asp?nid=947",
+"title": "【成法30｜學術活動】2026（第31屆）台灣醫法醫政論壇（台南場）暨成大法律系30周年誌慶論壇",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-13",
+"start": [
+9,
+0
+],
+"end": null,
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…分（09:30－12:30）。 📩 報名方式 報名連結：https://www.…"
+],
+"found": "2026-12-09",
+"pub": null,
+"v": 2
+},
+"https://bb.ncku.edu.tw/p/406-1019-309480,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://medicine.ncku.edu.tw/p/406-1152-309504,r3225.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學系",
+"url": "https://medicine.ncku.edu.tw/p/406-1152-309504,r3225.php?Lang=zh-tw",
+"title": "【轉知】2026AMEE系列課程分享會(6)",
+"topic": null,
+"speaker": "家庭醫學科 張秦松 副教授",
+"place": "醫學院四樓大會議室",
+"time_raw": null,
+"date": "2026-12-16",
+"start": [
+8,
+0
+],
+"end": [
+9,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-09",
+"pub": "2026-12-09",
+"v": 2
+},
+"https://medicine.ncku.edu.tw/p/406-1152-309504,r3487.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學系",
+"url": "https://medicine.ncku.edu.tw/p/406-1152-309504,r3487.php?Lang=zh-tw",
+"title": "【轉知】2026AMEE系列課程分享會(6)",
+"topic": null,
+"speaker": "家庭醫學科 張秦松 副教授",
+"place": "醫學院四樓大會議室",
+"time_raw": null,
+"date": "2026-12-16",
+"start": [
+8,
+0
+],
+"end": [
+9,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-09",
+"pub": "2026-12-09",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-309462,r2837.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://deoh.ncku.edu.tw/p/406-1122-309502,r2356.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://nursing.ncku.edu.tw/p/406-1106-309492,r988.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://deoh.ncku.edu.tw/p/406-1122-309501,r2356.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://deoh.ncku.edu.tw/p/406-1122-309500,r2356.php?Lang=zh-tw": {
+"lecture": false
 }
 }
