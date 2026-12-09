@@ -36023,5 +36023,69 @@
 },
 "https://deoh.ncku.edu.tw/p/406-1122-309500,r2356.php?Lang=zh-tw": {
 "lecture": false
+},
+"https://dps.ncku.edu.tw/p/406-1174-278851,r2979.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-309521,r4150.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://psychology.ncku.edu.tw/p/406-1235-309509,r4189.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "心理學系",
+"url": "https://psychology.ncku.edu.tw/p/406-1235-309509,r4189.php?Lang=zh-tw",
+"title": "【演講公告】12/11（五）15:00莊以琳學姊－Psychology × UX Design：從心理學跨足UX設計，歡迎踴躍參加！",
+"topic": "Psychology × UX Design",
+"speaker": "莊以琳（本系系友、跨國 AI 教育科技平台 UX 設計師）",
+"place": "國立成功大學社會科學院南棟2樓80201教室",
+"time_raw": "2026年12月11日（星期五）15:00–17:00",
+"date": "2026-12-11",
+"start": [
+15,
+0
+],
+"end": [
+17,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-10",
+"pub": null,
+"v": 2
+},
+"https://psychology.ncku.edu.tw/p/406-1235-309512,r4190.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://psychology.ncku.edu.tw/p/405-1235-309509,c32496.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "心理學系",
+"url": "https://psychology.ncku.edu.tw/p/405-1235-309509,c32496.php?Lang=zh-tw",
+"title": "【演講公告】12/11（五）15:00莊以琳學姊－Psychology × UX Design：從心理學跨足UX設計，歡迎踴躍參加！",
+"topic": "Psychology × UX Design",
+"speaker": "莊以琳（本系系友、跨國 AI 教育科技平台 UX 設計師）",
+"place": "國立成功大學社會科學院南棟2樓80201教室",
+"time_raw": "2026年12月11日（星期五）15:00–17:00",
+"date": "2026-12-11",
+"start": [
+15,
+0
+],
+"end": [
+17,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-10",
+"pub": "2026-12-09",
+"v": 2
+},
+"https://pharmacy.ncku.edu.tw/p/406-1125-252345,r1664.php?Lang=zh-tw": {
+"lecture": false
 }
 }
