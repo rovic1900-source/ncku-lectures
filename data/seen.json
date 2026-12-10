@@ -20424,34 +20424,6 @@
 "https://ot.ncku.edu.tw/p/406-1115-214808,r3109.php?Lang=zh-tw": {
 "lecture": false
 },
-"https://computing.ncku.edu.tw/p/406-1138-218949,r268.php?Lang=zh-tw": {
-"lecture": true,
-"unit": "敏求智慧運算學院",
-"url": "https://computing.ncku.edu.tw/p/406-1138-218949,r268.php?Lang=zh-tw",
-"title": "【活動公告】2026.08.12「Edge AI & 機器人技術交流工作坊」即日起開放報名，歡迎本校師生踴躍參與！",
-"topic": null,
-"speaker": null,
-"place": "勝利校區旺宏館二樓202教室",
-"time_raw": "115年8月12日(星期三) 14:00~16:30",
-"date": "2026-08-12",
-"start": [
-14,
-0
-],
-"end": [
-16,
-30
-],
-"tags": [
-"需報名"
-],
-"notes": [
-"報名：…202教室 活動主講：研華科技 活動報名：https://activity.…"
-],
-"found": "2026-11-03",
-"pub": "2026-08-04",
-"v": 2
-},
 "https://cge.ncku.edu.tw/p/406-1007-304694,r3941.php?Lang=zh-tw": {
 "lecture": false
 },
@@ -37519,6 +37491,209 @@
 "lecture": false
 },
 "https://up-ncku.tw/114-04-30-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/111-05-01-1/": {
+"lecture": false
+},
+"https://up-ncku.tw/111-04-20-1/": {
+"lecture": false
+},
+"https://up-ncku.tw/110-12-01-1/": {
+"lecture": false
+},
+"https://up-ncku.tw/110-11-14-2/": {
+"lecture": false
+},
+"https://up-ncku.tw/110-10-01-1/": {
+"lecture": false
+},
+"https://up-ncku.tw/110-07-02-1/": {
+"lecture": false
+},
+"https://up-ncku.tw/110-05-15-1/": {
+"lecture": false
+},
+"https://up-ncku.tw/110-03-05-3/": {
+"lecture": false
+},
+"https://up-ncku.tw/111-01-24-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/110-08-20-1/": {
+"lecture": false
+},
+"https://up-ncku.tw/110-04-24-3/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-02-18-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/category/%e6%9c%80%e6%96%b0%e6%b4%bb%e5%8b%95%e8%b3%87%e8%a8%8a/2025%e8%81%af%e5%90%88%e5%b9%b4%e6%9c%83/": {
+"lecture": false
+},
+"https://up-ncku.tw/category/%e6%9c%80%e6%96%b0%e6%b4%bb%e5%8b%95%e8%b3%87%e8%a8%8a/%e4%ba%a4%e6%8f%9b%e5%ad%b8%e7%94%9f%e8%a8%88%e7%95%ab/": {
+"lecture": false
+},
+"https://up-ncku.tw/category/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e5%85%b6%e4%bb%96%e6%b4%bb%e5%8b%95%e7%b4%80%e9%8c%84/": {
+"lecture": false
+},
+"https://up-ncku.tw/category/%e6%9c%80%e6%96%b0%e6%b4%bb%e5%8b%95%e8%b3%87%e8%a8%8a/%e5%85%b6%e4%bb%96%e6%b4%bb%e5%8b%95%e8%b3%87%e8%a8%8a/": {
+"lecture": false
+},
+"https://up-ncku.tw/category/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e5%9c%8b%e9%9a%9b%e9%a0%98%e8%88%aa/%e6%b4%bb%e5%8b%95%e6%88%90%e6%9e%9c/%e5%9c%8b%e9%9a%9b%e4%ba%ba%e6%89%8d%e5%9f%b9%e8%82%b2/": {
+"lecture": false
+},
+"https://up-ncku.tw/category/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e5%9c%8b%e9%9a%9b%e9%a0%98%e8%88%aa/%e6%b4%bb%e5%8b%95%e6%88%90%e6%9e%9c/%e5%9c%8b%e9%9a%9b%e5%ad%b8%e8%a1%93%e4%ba%a4%e6%b5%81/": {
+"lecture": false
+},
+"https://up-ncku.tw/category/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e5%9c%8b%e9%9a%9b%e9%a0%98%e8%88%aa/%e6%b4%bb%e5%8b%95%e6%88%90%e6%9e%9c/%e5%9c%8b%e9%9a%9b%e7%a7%91%e7%a0%94%e5%90%88%e4%bd%9c/": {
+"lecture": false
+},
+"https://up-ncku.tw/category/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e5%9c%8b%e9%9a%9b%e9%a0%98%e8%88%aa/%e6%b4%bb%e5%8b%95%e6%88%90%e6%9e%9c/%e5%9c%8b%e9%9a%9b%e8%aa%b2%e7%a8%8b%e8%88%87%e6%95%99%e5%ad%b8/": {
+"lecture": false
+},
+"https://up-ncku.tw/category/%e6%9c%80%e6%96%b0%e6%b4%bb%e5%8b%95%e8%b3%87%e8%a8%8a/": {
+"lecture": false
+},
+"https://up-ncku.tw/category/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e5%9c%8b%e9%9a%9b%e9%a0%98%e8%88%aa/%e6%b4%bb%e5%8b%95%e6%88%90%e6%9e%9c/%e6%b5%b7%e5%a4%96%e4%ba%a4%e6%b5%81%e5%8f%83%e8%a8%aa/": {
+"lecture": false
+},
+"https://up-ncku.tw/category/%e6%9c%80%e6%96%b0%e6%b4%bb%e5%8b%95%e8%b3%87%e8%a8%8a/%e7%ab%b6%e8%b3%bd%e8%88%87%e7%8d%8e%e5%ad%b8%e9%87%91/": {
+"lecture": false
+},
+"https://up-ncku.tw/category/%e6%9c%80%e6%96%b0%e6%b4%bb%e5%8b%95%e8%b3%87%e8%a8%8a/%e8%b7%a8%e5%9c%8b%e9%9b%99%e8%81%af%e5%ad%b8%e4%bd%8d/": {
+"lecture": false
+},
+"https://up-ncku.tw/2026/12/": {
+"lecture": false
+},
+"https://up-ncku.tw/2026/11/": {
+"lecture": false
+},
+"https://up-ncku.tw/2026/10/": {
+"lecture": false
+},
+"https://up-ncku.tw/2026/09/": {
+"lecture": false
+},
+"https://up-ncku.tw/2026/08/": {
+"lecture": false
+},
+"https://up-ncku.tw/2026/07/": {
+"lecture": false
+},
+"https://up-ncku.tw/2026/06/": {
+"lecture": false
+},
+"https://up-ncku.tw/2026/05/": {
+"lecture": false
+},
+"https://up-ncku.tw/2026/04/": {
+"lecture": false
+},
+"https://up-ncku.tw/2026/03/": {
+"lecture": false
+},
+"https://up-ncku.tw/2026/02/": {
+"lecture": false
+},
+"https://up-ncku.tw/2026/01/": {
+"lecture": false
+},
+"https://up-ncku.tw/2025/12/": {
+"lecture": false
+},
+"https://up-ncku.tw/2025/11/": {
+"lecture": false
+},
+"https://up-ncku.tw/2025/10/": {
+"lecture": false
+},
+"https://up-ncku.tw/2025/09/": {
+"lecture": false
+},
+"https://up-ncku.tw/2025/08/": {
+"lecture": false
+},
+"https://up-ncku.tw/2025/07/": {
+"lecture": false
+},
+"https://up-ncku.tw/2025/06/": {
+"lecture": false
+},
+"https://up-ncku.tw/2025/05/": {
+"lecture": false
+},
+"https://up-ncku.tw/2025/04/": {
+"lecture": false
+},
+"https://up-ncku.tw/2025/03/": {
+"lecture": false
+},
+"https://up-ncku.tw/2025/02/": {
+"lecture": false
+},
+"https://up-ncku.tw/2025/01/": {
+"lecture": false
+},
+"https://up-ncku.tw/en/event/%e7%9b%b8%e9%97%9c%e6%b4%bb%e5%8b%95%e7%b4%80%e9%8c%84/other/": {
+"lecture": false
+},
+"https://up-ncku.tw/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e7%9b%b8%e9%97%9c%e6%b4%bb%e5%8b%95%e7%b4%80%e9%8c%84/%e7%a0%94%e8%a8%8e%e6%9c%83/?s=": {
+"lecture": false
+},
+"https://up-ncku.tw/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e7%9b%b8%e9%97%9c%e6%b4%bb%e5%8b%95%e7%b4%80%e9%8c%84/%e7%a0%94%e8%a8%8e%e6%9c%83/%e5%9c%8b%e5%9c%9f%e8%ab%96%e5%a3%87/": {
+"lecture": false
+},
+"https://up-ncku.tw/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e7%9b%b8%e9%97%9c%e6%b4%bb%e5%8b%95%e7%b4%80%e9%8c%84/%e7%a0%94%e8%a8%8e%e6%9c%83/icities/": {
+"lecture": false
+},
+"https://up-ncku.tw/2015TCAC/": {
+"lecture": false
+},
+"https://up-ncku.tw/2015ICPD/": {
+"lecture": false
+},
+"https://up-ncku.tw/2015icities/": {
+"lecture": false
+},
+"https://up-ncku.tw/2014upforum/": {
+"lecture": true,
+"unit": "都市計劃學系",
+"url": "https://up-ncku.tw/2014upforum/",
+"title": "2014國土論壇",
+"topic": null,
+"speaker": null,
+"place": "70101 台南市大學路1號 都市計劃學系",
+"time_raw": null,
+"date": "2026-12-20",
+"start": null,
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": "2019-03-29",
+"v": 2
+},
+"https://up-ncku.tw/2014icities/": {
+"lecture": false
+},
+"https://up-ncku.tw/2013icities/": {
+"lecture": false
+},
+"https://up-ncku.tw/ifou2013_creative-renaissance/": {
+"lecture": false
+},
+"https://up-ncku.tw/2012icities/": {
+"lecture": false
+},
+"https://up-ncku.tw/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e7%9b%b8%e9%97%9c%e6%b4%bb%e5%8b%95%e7%b4%80%e9%8c%84/%e6%bc%94%e8%ac%9b/": {
+"lecture": false
+},
+"https://up-ncku.tw/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e7%9b%b8%e9%97%9c%e6%b4%bb%e5%8b%95%e7%b4%80%e9%8c%84/%e6%bc%94%e8%ac%9b/?s=": {
 "lecture": false
 }
 }
