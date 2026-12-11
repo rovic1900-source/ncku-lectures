@@ -37695,5 +37695,581 @@
 },
 "https://up-ncku.tw/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e7%9b%b8%e9%97%9c%e6%b4%bb%e5%8b%95%e7%b4%80%e9%8c%84/%e6%bc%94%e8%ac%9b/?s=": {
 "lecture": false
+},
+"https://flld.ncku.edu.tw/p/405-1165-309209,c22487.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://earth.ncku.edu.tw/p/403-1134-3287-1.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iim.ncku.edu.tw/p/406-1138-310057,r2130.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iim.ncku.edu.tw/p/405-1138-310057,c19379.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=783&index=1": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=782&index=2": {
+"lecture": true,
+"unit": "IMBA",
+"url": "https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=782&index=2",
+"title": "IMBA 專題講座｜加密貨幣的潛在風險",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-08",
+"start": null,
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": "2026-12-08",
+"v": 2
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=780&index=3": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=778&index=4": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=775&index=5": {
+"lecture": true,
+"unit": "IMBA",
+"url": "https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=775&index=5",
+"title": "演講活動｜林欽和副教授專題演講",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-11-24",
+"start": null,
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": "2026-11-24",
+"v": 2
+},
+"https://www.phys.ncku.edu.tw/colloquia-detail/1007/": {
+"lecture": true,
+"unit": "物理學系",
+"url": "https://www.phys.ncku.edu.tw/colloquia-detail/1007/",
+"title": "前沿量子科技研究中心量子資訊專題演講 Quantum Key Distribution: Why We Need It and Where It’s Heading 演講者 : 褚志崧  教授   (國立清華大學物理系) 演講地點 : 理學教學新大樓物理系1F 36173教室 2026 / 12 / 14 12:10",
+"topic": null,
+"speaker": "褚志崧 教授 (國立清華大學物理系)",
+"place": "理學教學新大樓物理系1F 36173教室",
+"time_raw": "2026 / 12 / 14",
+"date": "2026-12-14",
+"start": [
+12,
+10
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": null,
+"v": 2
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=773&index=6": {
+"lecture": true,
+"unit": "IMBA",
+"url": "https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=773&index=6",
+"title": "【專題演講公告】:Trade Sanctions and the Margins of International Trade",
+"topic": null,
+"speaker": null,
+"place": "Building of Management, Room 62201 (2nd Floor)",
+"time_raw": null,
+"date": "2026-11-17",
+"start": [
+14,
+0
+],
+"end": [
+16,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": "2026-11-17",
+"v": 2
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=771&index=7": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=770&index=8": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=766&index=9": {
+"lecture": true,
+"unit": "IMBA",
+"url": "https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=766&index=9",
+"title": "【專題演講公告】: Complex and Critical: AI Delegation in Supplier Selection",
+"topic": "Complex and Critical: AI Delegation in Supplier Selection",
+"speaker": null,
+"place": "62201教室",
+"time_raw": "2026年10月16日（星期五）14:00–16:00",
+"date": "2026-10-16",
+"start": [
+14,
+0
+],
+"end": [
+16,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": "2026-10-06",
+"v": 2
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=654&index=10": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310065,r4071.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-310068,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310065,r4074.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-310068,r3716.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ev.ncku.edu.tw/p/406-1184-310066,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://up-ncku.tw/115-12-11-01/": {
+"lecture": true,
+"unit": "都市計劃學系",
+"url": "https://up-ncku.tw/115-12-11-01/",
+"title": "【演講】臺南市都市更新政策與推動實務",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-14",
+"start": [
+10,
+30
+],
+"end": [
+12,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": "2026-12-11",
+"v": 2
+},
+"https://micimmun.ncku.edu.tw/p/406-1119-275129,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://micimmun.ncku.edu.tw/p/406-1119-275128,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://micimmun.ncku.edu.tw/p/406-1119-144919,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://hsm.ncku.edu.tw/p/406-1199-310072,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://hsm.ncku.edu.tw/p/406-1199-310072,r4239.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://web.hyd.ncku.edu.tw/?p=19245": {
+"lecture": false
+},
+"https://up-ncku.tw/114-04-11-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e7%9b%b8%e9%97%9c%e6%b4%bb%e5%8b%95%e7%b4%80%e9%8c%84/%e5%85%b6%e4%bb%96%e6%b4%bb%e5%8b%95/": {
+"lecture": false
+},
+"https://up-ncku.tw/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e7%9b%b8%e9%97%9c%e6%b4%bb%e5%8b%95%e7%b4%80%e9%8c%84/%e5%85%b6%e4%bb%96%e6%b4%bb%e5%8b%95/?s=": {
+"lecture": false
+},
+"https://up-ncku.tw/2019%e5%9c%8b%e9%9a%9b%e5%b7%a5%e4%bd%9c%e5%9d%8a/": {
+"lecture": true,
+"unit": "都市計劃學系",
+"url": "https://up-ncku.tw/2019%e5%9c%8b%e9%9a%9b%e5%b7%a5%e4%bd%9c%e5%9d%8a/",
+"title": "2019國際工作坊",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-09-29",
+"start": [
+21,
+8
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": "2019-05-08",
+"v": 2
+},
+"https://up-ncku.tw/2019expo/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-06-16-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-06-05-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-03-23-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-02-12-05/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-06-16-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/%e5%ad%b8%e7%94%9f%e5%b0%88%e5%8d%80/%e6%9c%80%e6%96%b0%e6%b4%bb%e5%8b%95%e8%b3%87%e8%a8%8a/?s=": {
+"lecture": false
+},
+"https://up-ncku.tw/115-06-22-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-05-20-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-04-11-04/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-03-12-02/": {
+"lecture": false
+},
+"https://mss.ncku.edu.tw/p/406-1202-309494,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://up-ncku.tw/115-01-06-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-12-12-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/2025-07-25-01/": {
+"lecture": false
+},
+"https://mss.ncku.edu.tw/p/405-1202-309494,c30287.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://up-ncku.tw/115-08-25-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-04-29-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-03-30-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-02-12-04/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-12-01-05/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-09-15-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-09-12-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-01-22-03/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-01-22-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/%e6%9c%80%e6%96%b0%e6%b6%88%e6%81%af/%e5%85%a8%e9%83%a8%e5%85%ac%e5%91%8a/": {
+"lecture": false
+},
+"https://up-ncku.tw/en/news/news/": {
+"lecture": false
+},
+"https://up-ncku.tw/%e6%9c%80%e6%96%b0%e6%b6%88%e6%81%af/%e5%85%a8%e9%83%a8%e5%85%ac%e5%91%8a/?s=": {
+"lecture": false
+},
+"https://up-ncku.tw/115-11-12-01/": {
+"lecture": true,
+"unit": "都市計劃學系",
+"url": "https://up-ncku.tw/115-11-12-01/",
+"title": "【國際學術交流】大阪大學 × 成大都計｜臺南都市萎縮與鄉村永續發展研究工作坊",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-11-12",
+"start": null,
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": "2026-11-12",
+"v": 2
+},
+"https://up-ncku.tw/115-11-10-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-11-05-02/": {
+"lecture": true,
+"unit": "都市計劃學系",
+"url": "https://up-ncku.tw/115-11-05-02/",
+"title": "【國際人才培育】Tufts University × NCKU 博士生論文寫作與國際期刊發表工作坊",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-10-28",
+"start": null,
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": "2026-11-05",
+"v": 2
+},
+"https://up-ncku.tw/115-11-05-01/": {
+"lecture": true,
+"unit": "都市計劃學系",
+"url": "https://up-ncku.tw/115-11-05-01/",
+"title": "【國際學術交流】Tufts University × NCKU 都市萎縮研究工作坊",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-10-29",
+"start": null,
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": "2026-11-05",
+"v": 2
+},
+"https://up-ncku.tw/115-10-29-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-10-22-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-10-22-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-09-30-01/": {
+"lecture": true,
+"unit": "都市計劃學系",
+"url": "https://up-ncku.tw/115-09-30-01/",
+"title": "【海外參訪與科研合作】NCKU × The University of Osaka 國際研究工作坊",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-09-24",
+"start": null,
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": "2026-09-30",
+"v": 2
+},
+"https://up-ncku.tw/115-09-24-01/": {
+"lecture": true,
+"unit": "都市計劃學系",
+"url": "https://up-ncku.tw/115-09-24-01/",
+"title": "【演講】國土計畫與鄉村地區整體規劃",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-10-01",
+"start": [
+10,
+0
+],
+"end": [
+12,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": "2026-09-24",
+"v": 2
+},
+"https://up-ncku.tw/115-09-22-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-09-20-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-09-17-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-09-11-01/": {
+"lecture": true,
+"unit": "都市計劃學系",
+"url": "https://up-ncku.tw/115-09-11-01/",
+"title": "【論壇】南部地區未來產業趨勢下的跨域治理與部門整合機制新挑戰",
+"topic": null,
+"speaker": null,
+"place": "國立成功大學都市計劃學系50102演講廳(衍古講堂)（台南市東區大學路1號成大都計系）",
+"time_raw": "2026/09/16（三）10:00－12:30",
+"date": "2026-09-16",
+"start": [
+10,
+0
+],
+"end": null,
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…理方式：實體會議與線上直播同步辦理 報名連結：https://forms.gle…"
+],
+"found": "2026-12-11",
+"pub": "2026-09-11",
+"v": 2
+},
+"https://up-ncku.tw/115-09-10-03/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-09-10-01/": {
+"lecture": true,
+"unit": "都市計劃學系",
+"url": "https://up-ncku.tw/115-09-10-01/",
+"title": "【演講】超越潛在可及性—運用行動數據揭開都市機會與實際移動之間的落差",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-09-15",
+"start": [
+13,
+30
+],
+"end": [
+15,
+30
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": "2026-09-10",
+"v": 2
+},
+"https://up-ncku.tw/115-09-05-01/": {
+"lecture": true,
+"unit": "都市計劃學系",
+"url": "https://up-ncku.tw/115-09-05-01/",
+"title": "【工作坊】2026 NCKU ✕ 東京國際工作坊",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-09-05",
+"start": [
+11,
+48
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-11",
+"pub": "2026-09-05",
+"v": 2
+},
+"https://up-ncku.tw/115-09-03-01/": {
+"lecture": true,
+"unit": "都市計劃學系",
+"url": "https://up-ncku.tw/115-09-03-01/",
+"title": "【論壇】氣候變遷調適與國土空間規劃之整合治理推動策略",
+"topic": null,
+"speaker": null,
+"place": "集思台大會議中心亞歷山大廳（臺北市大安區學府里羅斯福路四段85號B1）",
+"time_raw": "2026.09.22（二）9:30－12:00",
+"date": "2026-09-22",
+"start": [
+9,
+30
+],
+"end": null,
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…式：實體會議與線上直播同步辦理 ◆ 報名連結：https://reurl.cc/…"
+],
+"found": "2026-12-11",
+"pub": "2026-09-03",
+"v": 2
+},
+"https://up-ncku.tw/115-09-03-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-09-01-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-08-17-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-08-11-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-08-10-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-08-03-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-07-20-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-07-18-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-07-18-01/": {
+"lecture": false
 }
 }
