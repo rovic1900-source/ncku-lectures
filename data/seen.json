@@ -38271,5 +38271,127 @@
 },
 "https://up-ncku.tw/115-07-18-01/": {
 "lecture": false
+},
+"https://mp.ncku.edu.tw/115-2-coursera-%e5%b8%b3%e8%99%9f%e7%94%b3%e8%ab%8b%e7%99%bb%e8%a8%98/": {
+"lecture": false
+},
+"https://mp.ncku.edu.tw/%e3%80%90%e5%ad%b8%e8%a1%93%e6%bc%94%e8%ac%9b%e3%80%91%e5%be%b7%e5%b7%9e%e8%be%b2%e5%b7%a5%e5%a4%a7%e5%ad%b8-%e8%a9%b9%e7%b4%85%e5%85%b5%e5%8d%9a%e5%a3%ab-12-10%ef%bc%88%e5%9b%9b%ef%bc%891520/": {
+"lecture": true,
+"unit": "資源工程學系",
+"url": "https://mp.ncku.edu.tw/%e3%80%90%e5%ad%b8%e8%a1%93%e6%bc%94%e8%ac%9b%e3%80%91%e5%be%b7%e5%b7%9e%e8%be%b2%e5%b7%a5%e5%a4%a7%e5%ad%b8-%e8%a9%b9%e7%b4%85%e5%85%b5%e5%8d%9a%e5%a3%ab-12-10%ef%bc%88%e5%9b%9b%ef%bc%891520/",
+"title": "【學術演講】德州農工大學 詹紅兵博士 @ 12/17（四）15:20",
+"topic": "(1) From Groundwater to Geothermal: Aquifer Physics for Water, Environment, and Clean Energy. (2) The Power of the “Transfer”: Navigating Your Professional Journey in a Changing World.",
+"speaker": "德州農工大學 詹紅兵博士",
+"place": "測量及空間資訊學系 經緯廳",
+"time_raw": "12/17（四）15:20-17:10",
+"date": "2026-12-17",
+"start": [
+15,
+20
+],
+"end": [
+17,
+10
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-12",
+"pub": "2026-12-07",
+"v": 2
+},
+"https://mp.ncku.edu.tw/%e8%b3%87%e6%ba%90%e4%ba%ba%e6%a6%ae%e8%ad%bd%e6%a6%9c/": {
+"lecture": false
+},
+"https://mp.ncku.edu.tw/%e3%80%90%e8%81%b7%e6%b6%af%e7%b4%a0%e9%a4%8a%e3%80%91%e5%bf%83%e6%89%80%e5%9c%a8%e5%bf%83%e7%90%86%e6%b2%bb%e7%99%82%e6%89%80-%e5%90%b3%e6%b7%91%e7%9c%9e%e8%87%a8%e5%ba%8a%e5%bf%83%e7%90%86/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-07-31-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-07-06-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-06-18-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-06-12-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-05-28-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-05-14-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-05-08-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-05-04-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-04-29-03/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-04-24-03/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-04-24-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-04-24-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-04-09-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-03-31-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-03-13-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-03-12-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-03-10-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-03-02-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-02-12-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-02-06-03/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-02-06-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-02-06-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-01-21-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-01-08-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-01-06-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-01-02-02-3/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-12-16-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-12-10-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-12-01-04/": {
+"lecture": false
 }
 }
