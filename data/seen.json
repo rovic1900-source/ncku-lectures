@@ -20383,29 +20383,6 @@
 "https://ot.ncku.edu.tw/p/406-1115-266760,r3109.php?Lang=zh-tw": {
 "lecture": false
 },
-"https://computing.ncku.edu.tw/p/406-1138-218997,r268.php?Lang=zh-tw": {
-"lecture": true,
-"unit": "敏求智慧運算學院",
-"url": "https://computing.ncku.edu.tw/p/406-1138-218997,r268.php?Lang=zh-tw",
-"title": "【演講公告】8/14 國際學者跨域講座- A Few Lessons from the Dragonfly: From Biological Sensing to Autonomous Systems，即日起開放報名，歡 迎本校師生踴躍參與！",
-"topic": "A Few Lessons from the Dragonfly: From Biological Sensing to Autonomous Systems",
-"speaker": null,
-"place": null,
-"time_raw": null,
-"date": "2026-08-14",
-"start": null,
-"end": null,
-"tags": [
-"開放",
-"需報名"
-],
-"notes": [
-"報名：…精彩講座都不容錯過！歡迎全校師生踴躍報名參加！ 演講主題：A Few Les…"
-],
-"found": "2026-11-03",
-"pub": "2026-08-11",
-"v": 2
-},
 "https://pt.ncku.edu.tw/p/406-1178-288672,r2866.php?Lang=zh-tw": {
 "lecture": false
 },
@@ -38450,6 +38427,48 @@
 "lecture": false
 },
 "https://up-ncku.tw/114-10-13-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-09-12-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-09-02-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-08-28-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-08-28-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-08-25-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-08-22-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-08-18-03/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-08-18-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-08-18-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-08-14-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-08-14-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-08-07-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-08-01-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-07-23-02/": {
 "lecture": false
 }
 }
