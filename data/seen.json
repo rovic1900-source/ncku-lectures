@@ -38538,5 +38538,251 @@
 },
 "https://up-ncku.tw/114-04-25-01/": {
 "lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310138,r3765.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310111,r3765.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310110,r3765.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310138,r3750.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310111,r3750.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310110,r3750.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://chinese.ncku.edu.tw/p/406-1142-310121,r2076.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.phys.ncku.edu.tw/news-detail/1242/": {
+"lecture": false
+},
+"https://chinese.ncku.edu.tw/p/406-1142-295626,r1185.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ba.ncku.edu.tw/p/406-1177-310106,r2800.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.phys.ncku.edu.tw/colloquia-detail/976__7/": {
+"lecture": true,
+"unit": "物理學系",
+"url": "https://www.phys.ncku.edu.tw/colloquia-detail/976__7/",
+"title": "凝態物理seminar Investigating Altermagnetic Giant Magnetoresistance Systems Using Quantum Well Models 演講者 : Yu-Hsiang Wang (王鈺翔), Master student  -   (-) 演講地點 : 理學教學新大樓物理系 5F 多功能交誼廳 2026 / 12 / 16 16:15",
+"topic": null,
+"speaker": "Yu-Hsiang Wang (王鈺翔), Master student - (-)",
+"place": "理學教學新大樓物理系 5F 多功能交誼廳",
+"time_raw": "2026 / 12 / 16",
+"date": "2026-12-16",
+"start": [
+16,
+15
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-14",
+"pub": null,
+"v": 2
+},
+"https://www.phys.ncku.edu.tw/colloquia-detail/976__6/": {
+"lecture": true,
+"unit": "物理學系",
+"url": "https://www.phys.ncku.edu.tw/colloquia-detail/976__6/",
+"title": "凝態物理seminar A Geometry-Tunable Topological Platform: From Multiple Dirac Nodes to Berry Curvature Dipoles and Chern Numbers 演講者 : Ying-Je Lee (李穎哲), PhD student  -   (-) 演講地點 : 理學教學新大樓物理系 5F 多功能交誼廳 2026 / 12 / 16 16:15",
+"topic": null,
+"speaker": "Ying-Je Lee (李穎哲), PhD student - (-)",
+"place": "理學教學新大樓物理系 5F 多功能交誼廳",
+"time_raw": "2026 / 12 / 16",
+"date": "2026-12-16",
+"start": [
+16,
+15
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-14",
+"pub": null,
+"v": 2
+},
+"https://pehl.ncku.edu.tw/p/406-1136-310116,r3115.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pehl.ncku.edu.tw/p/406-1136-310118,r2097.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pehl.ncku.edu.tw/p/406-1136-310116,r2097.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310129,r4071.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-310107,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310129,r4192.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-310107,r3716.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310125,r4141.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "材料科學及工程學系",
+"url": "https://mse.ncku.edu.tw/p/406-1234-310125,r4141.php?Lang=zh-tw",
+"title": "「雙聲對談，解碼 AI 未來」英語 Podcast 競賽",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2027-04-11",
+"start": null,
+"end": null,
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…老師。不限科系，歡迎跨系組隊！ ◾ 報名方式 由一位組員擔任代表人，填寫 Goo…"
+],
+"found": "2026-12-14",
+"pub": "2026-12-14",
+"v": 2
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/13648": {
+"lecture": true,
+"unit": "資訊工程學系",
+"url": "https://www.csie.ncku.edu.tw/zh-hant/news/13648",
+"title": "【轉發】【雙語辦公室】敬請系所協助轉知競賽活動：「雙聲對談，解碼 AI 未來」英語 Podcast 競賽“Two Voices, Decoding AI Future”English Podcast Competition報名開跑啦！",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2027-04-11",
+"start": null,
+"end": null,
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…指導老師。不限科系，歡迎跨系組隊！ 報名方式 由一位組員擔任代表人，填寫 Goo…"
+],
+"found": "2026-12-14",
+"pub": "2026-12-14",
+"v": 2
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/13647": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310125,r11.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "材料科學及工程學系",
+"url": "https://mse.ncku.edu.tw/p/406-1234-310125,r11.php?Lang=zh-tw",
+"title": "「雙聲對談，解碼 AI 未來」英語 Podcast 競賽",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2027-04-11",
+"start": [
+23,
+59
+],
+"end": null,
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…老師。不限科系，歡迎跨系組隊！ ◾ 報名方式 由一位組員擔任代表人，填寫 Goo…"
+],
+"found": "2026-12-14",
+"pub": "2026-12-14",
+"v": 2
+},
+"https://sname.ncku.edu.tw/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91-115-2-%e6%99%ae%e7%89%a9%e5%af%a6%e9%a9%97%e8%aa%b2%e7%a8%8b_%e5%8a%a0%e7%b0%bd%e8%be%a6%e6%b3%95%e7%89%b9%e6%ae%8a%e6%b5%81%e7%a8%8b_%e7%94%b3%e8%ab%8b/": {
+"lecture": false
+},
+"https://www.econ.ncku.edu.tw/ActNews.asp?newsid=943": {
+"lecture": false
+},
+"https://up-ncku.tw/115-12-14-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-12-14-01/": {
+"lecture": false
+},
+"https://neuro-med.ncku.edu.tw/p/406-1131-310104,r2003.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://nursing.ncku.edu.tw/p/406-1106-310130,r988.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mt.ncku.edu.tw/p/406-1151-310150,r11.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學檢驗生物技術學系",
+"url": "https://mt.ncku.edu.tw/p/406-1151-310150,r11.php?Lang=zh-tw",
+"title": "[演講] 2026.12.23 黃麗蓉研究員 Novel Cell-Based Immunotherapies for Hepatocellular Carcinoma",
+"topic": null,
+"speaker": "黃麗蓉 研究員（國家衛生研究院 分子與基因醫學研究所）",
+"place": "生醫卓群大樓 8 樓 13830 會議室",
+"time_raw": "民國 115 年 12 月 23 日（三）11:00–12:00",
+"date": "2026-12-23",
+"start": [
+11,
+0
+],
+"end": [
+12,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-14",
+"pub": "2026-12-14",
+"v": 2
+},
+"https://mt.ncku.edu.tw/p/406-1151-310147,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pt.ncku.edu.tw/p/406-1178-310139,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mt.ncku.edu.tw/p/406-1151-310146,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mt.ncku.edu.tw/p/406-1151-310145,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pt.ncku.edu.tw/p/406-1178-310139,r2866.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mt.ncku.edu.tw/p/406-1151-310144,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mt.ncku.edu.tw/p/406-1151-310143,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mt.ncku.edu.tw/p/406-1151-310140,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://up-ncku.tw/114-04-02-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/114-03-28-02/": {
+"lecture": false
 }
 }
