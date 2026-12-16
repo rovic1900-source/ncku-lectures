@@ -39381,5 +39381,260 @@
 },
 "https://up-ncku.tw/114-03-15-01/": {
 "lecture": false
+},
+"https://me.ncku.edu.tw/news_detail.php?news_rkey=PX2RC32RVK": {
+"lecture": false
+},
+"https://www.phys.ncku.edu.tw/colloquia-detail/1015/": {
+"lecture": true,
+"unit": "物理學系",
+"url": "https://www.phys.ncku.edu.tw/colloquia-detail/1015/",
+"title": "前沿量子科技研究中心通識演講 Navigating Various Disorders and Dynamics in Strongly Coupled Light-Matter Systems 演講者 : Hsing-Ta (Theta) Chen  教授   (Department of Chemistry and Biochemistry, University of Notre Dame, USA) 演講地點 : 理學教學新大樓 2F 前沿量子中心演講廳 2026 / 12 / 21 15:00",
+"topic": null,
+"speaker": "Hsing-Ta (Theta) Chen 教授 (Department of Chemistry and Biochemistry, University of Notre Dame, USA)",
+"place": "理學教學新大樓 2F 前沿量子中心演講廳",
+"time_raw": "2026 / 12 / 21",
+"date": "2026-12-21",
+"start": [
+15,
+0
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-16",
+"pub": null,
+"v": 2
+},
+"https://civil.ncku.edu.tw/p/406-1232-310251,r4073.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "土木工程學系",
+"url": "https://civil.ncku.edu.tw/p/406-1232-310251,r4073.php?Lang=zh-tw",
+"title": "115學年度第1學期碩士班專題演講簽到記錄",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-24",
+"start": null,
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-16",
+"pub": "2026-12-16",
+"v": 2
+},
+"https://www.ee.ncku.edu.tw/announcement_content.php?ann_id=4548": {
+"lecture": true,
+"unit": "電機工程學系",
+"url": "https://www.ee.ncku.edu.tw/announcement_content.php?ann_id=4548",
+"title": "「雙聲對談，解碼 AI 未來」英語 Podcast 競賽",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2027-04-11",
+"start": [
+23,
+59
+],
+"end": null,
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…老師。不限科系，歡迎跨系組隊！ ◾ 報名方式 由一位組員擔任代表人，填寫 Goo…"
+],
+"found": "2026-12-16",
+"pub": "2026-12-16",
+"v": 2
+},
+"https://csi.ee.ncku.edu.tw/announcement_content.php?ann_id=4548": {
+"lecture": true,
+"unit": "智慧資訊安全碩士學位學程",
+"url": "https://csi.ee.ncku.edu.tw/announcement_content.php?ann_id=4548",
+"title": "「雙聲對談，解碼 AI 未來」英語 Podcast 競賽",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2027-04-11",
+"start": [
+23,
+59
+],
+"end": null,
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…老師。不限科系，歡迎跨系組隊！ ◾ 報名方式 由一位組員擔任代表人，填寫 Goo…"
+],
+"found": "2026-12-16",
+"pub": "2026-12-16",
+"v": 2
+},
+"https://ice.ee.ncku.edu.tw/announcement_content.php?ann_id=4548": {
+"lecture": true,
+"unit": "通訊工程研究所",
+"url": "https://ice.ee.ncku.edu.tw/announcement_content.php?ann_id=4548",
+"title": "「雙聲對談，解碼 AI 未來」英語 Podcast 競賽",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2027-04-11",
+"start": [
+23,
+59
+],
+"end": null,
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…老師。不限科系，歡迎跨系組隊！ ◾ 報名方式 由一位組員擔任代表人，填寫 Goo…"
+],
+"found": "2026-12-16",
+"pub": "2026-12-16",
+"v": 2
+},
+"https://ime.ee.ncku.edu.tw/announcement_content.php?ann_id=4548": {
+"lecture": true,
+"unit": "微電子工程研究所",
+"url": "https://ime.ee.ncku.edu.tw/announcement_content.php?ann_id=4548",
+"title": "「雙聲對談，解碼 AI 未來」英語 Podcast 競賽",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2027-04-11",
+"start": [
+23,
+59
+],
+"end": null,
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…老師。不限科系，歡迎跨系組隊！ ◾ 報名方式 由一位組員擔任代表人，填寫 Goo…"
+],
+"found": "2026-12-16",
+"pub": "2026-12-16",
+"v": 2
+},
+"https://nice.ee.ncku.edu.tw/announcement_content.php?ann_id=4548": {
+"lecture": true,
+"unit": "奈米積體電路工程碩士學位學程",
+"url": "https://nice.ee.ncku.edu.tw/announcement_content.php?ann_id=4548",
+"title": "「雙聲對談，解碼 AI 未來」英語 Podcast 競賽",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2027-04-11",
+"start": [
+23,
+59
+],
+"end": null,
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…老師。不限科系，歡迎跨系組隊！ ◾ 報名方式 由一位組員擔任代表人，填寫 Goo…"
+],
+"found": "2026-12-16",
+"pub": "2026-12-16",
+"v": 2
+},
+"https://bb.ncku.edu.tw/p/406-1019-310265,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://dbbs.ncku.edu.tw/p/406-1153-310262,r1753.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://medicine.ncku.edu.tw/p/406-1152-310241,r3225.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學系",
+"url": "https://medicine.ncku.edu.tw/p/406-1152-310241,r3225.php?Lang=zh-tw",
+"title": "【轉知】2026AMEE系列課程分享會(7)",
+"topic": null,
+"speaker": "醫學生 阮筱淇/廖旭飛/楊承叡",
+"place": "醫學院四樓大會議室",
+"time_raw": null,
+"date": "2026-12-23",
+"start": [
+8,
+0
+],
+"end": [
+9,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-16",
+"pub": "2026-12-16",
+"v": 2
+},
+"https://medicine.ncku.edu.tw/p/406-1152-310241,r3487.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學系",
+"url": "https://medicine.ncku.edu.tw/p/406-1152-310241,r3487.php?Lang=zh-tw",
+"title": "【轉知】2026AMEE系列課程分享會(7)",
+"topic": null,
+"speaker": "醫學生 阮筱淇/廖旭飛/楊承叡",
+"place": "醫學院四樓大會議室",
+"time_raw": null,
+"date": "2026-12-23",
+"start": [
+8,
+0
+],
+"end": [
+9,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-16",
+"pub": "2026-12-16",
+"v": 2
+},
+"https://nursing.ncku.edu.tw/p/406-1106-310244,r988.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://web.hyd.ncku.edu.tw/?p=19320": {
+"lecture": false
+},
+"https://web.hyd.ncku.edu.tw/?p=19286": {
+"lecture": false
+},
+"https://mt.ncku.edu.tw/p/406-1151-297983,r1705.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://web.hyd.ncku.edu.tw/?p=19322": {
+"lecture": false
+},
+"https://mt.ncku.edu.tw/p/406-1151-297983,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ais2m.ncku.edu.tw/?action=news&id=2650": {
+"lecture": false
 }
 }
