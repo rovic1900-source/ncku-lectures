@@ -39279,5 +39279,107 @@
 },
 "https://up-ncku.tw/114-03-19-01/": {
 "lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310232,r4141.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310231,r4141.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310232,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310231,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://cpd.ncku.edu.tw/p/406-1021-310239,r3277.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "規劃與設計學院",
+"url": "https://cpd.ncku.edu.tw/p/406-1021-310239,r3277.php?Lang=zh-tw",
+"title": "【學院研究日特別講座】12/24 海委會吳欣修副主委《臺灣海洋政策及海洋永續發展》講座",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-24",
+"start": [
+12,
+0
+],
+"end": null,
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…光復校區C-Hub創意基地3樓 🔥 報名連結： https://forms.gl…"
+],
+"found": "2026-12-16",
+"pub": null,
+"v": 2
+},
+"https://cpd.ncku.edu.tw/p/406-1021-310239,r3272.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "規劃與設計學院",
+"url": "https://cpd.ncku.edu.tw/p/406-1021-310239,r3272.php?Lang=zh-tw",
+"title": "【學院研究日特別講座】12/24 海委會吳欣修副主委《臺灣海洋政策及海洋永續發展》講座",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-24",
+"start": [
+12,
+0
+],
+"end": null,
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…光復校區C-Hub創意基地3樓 🔥 報名連結： https://forms.gl…"
+],
+"found": "2026-12-16",
+"pub": null,
+"v": 2
+},
+"https://cpd.ncku.edu.tw/p/405-1021-310239,c28374.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "規劃與設計學院",
+"url": "https://cpd.ncku.edu.tw/p/405-1021-310239,c28374.php?Lang=zh-tw",
+"title": "【學院研究日特別講座】12/24 海委會吳欣修副主委《臺灣海洋政策及海洋永續發展》講座",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-24",
+"start": [
+12,
+0
+],
+"end": null,
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…光復校區C-Hub創意基地3樓 🔥 報名連結： https://forms.gl…"
+],
+"found": "2026-12-16",
+"pub": "2026-12-16",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-310238,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://med.ncku.edu.tw/p/406-1015-310238,r2837.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://med.ncku.edu.tw/p/406-1015-310238,r2042.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://med.ncku.edu.tw/p/406-1015-310238,r2041.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://up-ncku.tw/114-03-15-01/": {
+"lecture": false
 }
 }
