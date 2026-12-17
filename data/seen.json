@@ -39639,5 +39639,67 @@
 },
 "https://web.hyd.ncku.edu.tw/?p=19326": {
 "lecture": false
+},
+"https://archaeology.ncku.edu.tw/p/406-1208-310272,r3925.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://dps.ncku.edu.tw/p/406-1174-310271,r2977.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "光電科學與工程學系",
+"url": "https://dps.ncku.edu.tw/p/406-1174-310271,r2977.php?Lang=zh-tw",
+"title": "115/12/18 專題演講公告",
+"topic": "求職技巧、履歷撰寫 ,含括半導體/光電相關產業的發展",
+"speaker": null,
+"place": "綜合大樓4F 48424室",
+"time_raw": null,
+"date": "2026-12-18",
+"start": [
+14,
+10
+],
+"end": [
+15,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-17",
+"pub": null,
+"v": 2
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4186&index=2": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4128&index=3": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4113&index=4": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4110&index=5": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4074&index=6": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4063&index=7": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4061&index=8": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4026&index=9": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4007&index=10": {
+"lecture": false
+},
+"https://eecs.ncku.edu.tw/p/406-1020-310282,r2615.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://eecs.ncku.edu.tw/p/406-1020-310282,r668.php?Lang=zh-tw": {
+"lecture": false
 }
 }
