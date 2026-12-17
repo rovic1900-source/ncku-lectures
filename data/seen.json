@@ -39701,5 +39701,253 @@
 },
 "https://eecs.ncku.edu.tw/p/406-1020-310282,r668.php?Lang=zh-tw": {
 "lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2292&index=1": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2289&index=2": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2264&index=3": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2253&index=4": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2247&index=5": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2240&index=6": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2245&index=7": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2236&index=8": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2235&index=9": {
+"lecture": false
+},
+"https://earth.ncku.edu.tw/p/406-1134-310301,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://earth.ncku.edu.tw/p/406-1134-310301,r3284.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4248&index=1": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4188&index=2": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4183&index=3": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4122&index=4": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4115&index=5": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4106&index=6": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4046&index=7": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4034&index=8": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4030&index=9": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4019&index=10": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4247&index=1": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4198&index=2": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310286,r4071.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310286,r4075.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://geomatics.ncku.edu.tw/p/406-1225-310303,r3965.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://geomatics.ncku.edu.tw/p/406-1225-310308,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://geomatics.ncku.edu.tw/p/406-1225-310308,r3936.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310290,r4141.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.ee.ncku.edu.tw/announcement_content.php?ann_id=4550": {
+"lecture": false
+},
+"https://www.ee.ncku.edu.tw/announcement_content.php?ann_id=4549": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-267649,r2729.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/13655": {
+"lecture": false
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/13654": {
+"lecture": true,
+"unit": "資訊工程學系",
+"url": "https://www.csie.ncku.edu.tw/zh-hant/news/13654",
+"title": "12/23成大×雪梨科技大學國際學術交流工作坊",
+"topic": "從成大出發 開啟國際交流機會",
+"speaker": null,
+"place": "成大資汛工程學系新系館一樓滑鼠廳",
+"time_raw": "2026/12/23(三)12:30-16:30",
+"date": "2026-12-23",
+"start": [
+12,
+30
+],
+"end": [
+16,
+30
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-17",
+"pub": "2026-12-17",
+"v": 2
+},
+"https://ime.ee.ncku.edu.tw/announcement_content.php?ann_id=4550": {
+"lecture": false
+},
+"https://ime.ee.ncku.edu.tw/announcement_content.php?ann_id=4549": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-267489,r2729.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310290,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-266323,r2729.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ice.ee.ncku.edu.tw/announcement_content.php?ann_id=4550": {
+"lecture": false
+},
+"https://ice.ee.ncku.edu.tw/announcement_content.php?ann_id=4549": {
+"lecture": false
+},
+"https://nice.ee.ncku.edu.tw/announcement_content.php?ann_id=4550": {
+"lecture": false
+},
+"https://nice.ee.ncku.edu.tw/announcement_content.php?ann_id=4549": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-265541,r2729.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://csi.ee.ncku.edu.tw/announcement_content.php?ann_id=4550": {
+"lecture": false
+},
+"https://csi.ee.ncku.edu.tw/announcement_content.php?ann_id=4549": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-260541,r2729.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-259885,r2729.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-259729,r2729.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-252799,r2730.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-288107,r2731.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-266958,r2731.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-264287,r2731.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-256996,r2731.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-249073,r2731.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-244911,r2731.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://up-ncku.tw/115-12-17-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-12-17-01/": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-252503,r2732.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://cpd.ncku.edu.tw/p/406-1021-310318,r3277.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-292388,r2733.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://cpd.ncku.edu.tw/p/406-1021-310318,r3272.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://cpd.ncku.edu.tw/p/405-1021-310318,c28374.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-289253,r2733.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-277636,r2733.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-278096,r2734.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-271098,r2734.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-259576,r2734.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-255470,r2734.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://itps.ncku.edu.tw/p/406-1148-310284,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://itps.ncku.edu.tw/p/406-1148-310284,r2761.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://itps.ncku.edu.tw/p/405-1148-310284,c82.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pharma.ncku.edu.tw/p/406-1233-310300,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://nursing.ncku.edu.tw/p/406-1106-310297,r988.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://web.hyd.ncku.edu.tw/?p=19331": {
+"lecture": false
 }
 }
