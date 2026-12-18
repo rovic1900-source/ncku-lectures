@@ -40010,5 +40010,202 @@
 "found": "2026-12-18",
 "pub": "2026-12-18",
 "v": 2
+},
+"https://flld.ncku.edu.tw/p/406-1165-310344,r2588.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://dps.ncku.edu.tw/p/406-1174-310365,r2979.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2294&index=1": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2292&index=2": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2289&index=3": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2264&index=4": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2253&index=5": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2247&index=6": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2240&index=7": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2245&index=8": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2236&index=9": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2235&index=10": {
+"lecture": false
+},
+"https://eng.ncku.edu.tw/p/406-1014-310374,r888.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://eng.ncku.edu.tw/p/406-1014-310369,r888.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iaa.ncku.edu.tw/p/406-1104-310359,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://eng.ncku.edu.tw/p/406-1014-310374,r1785.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://eng.ncku.edu.tw/p/406-1014-310369,r1785.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.ee.ncku.edu.tw/announcement_content.php?ann_id=4551": {
+"lecture": false
+},
+"https://ime.ee.ncku.edu.tw/announcement_content.php?ann_id=4551": {
+"lecture": false
+},
+"https://ice.ee.ncku.edu.tw/announcement_content.php?ann_id=4551": {
+"lecture": false
+},
+"https://nice.ee.ncku.edu.tw/announcement_content.php?ann_id=4551": {
+"lecture": false
+},
+"https://csi.ee.ncku.edu.tw/announcement_content.php?ann_id=4551": {
+"lecture": false
+},
+"https://psychology.ncku.edu.tw/p/406-1235-310336,r4189.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "心理學系",
+"url": "https://psychology.ncku.edu.tw/p/406-1235-310336,r4189.php?Lang=zh-tw",
+"title": "【演講公告】12/18 邀請陽明交通大學余庭煇副教授蒞臨演講，歡迎踴躍出席",
+"topic": "流動與邊界：跨國與性別交織性的田野實踐",
+"speaker": "余庭煇副教授(陽明交通大學社會與文化研究所)",
+"place": "成大社會科學院北棟2樓心理學系階梯教室",
+"time_raw": "2026 / 12/18（五）13:10 pm – 15:00 pm",
+"date": "2026-12-18",
+"start": [
+13,
+10
+],
+"end": [
+15,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-18",
+"pub": null,
+"v": 2
+},
+"https://psychology.ncku.edu.tw/p/405-1235-310336,c32496.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "心理學系",
+"url": "https://psychology.ncku.edu.tw/p/405-1235-310336,c32496.php?Lang=zh-tw",
+"title": "【演講公告】12/18 邀請陽明交通大學余庭煇副教授蒞臨演講，歡迎踴躍出席",
+"topic": "流動與邊界：跨國與性別交織性的田野實踐",
+"speaker": "余庭煇副教授(陽明交通大學社會與文化研究所)",
+"place": "成大社會科學院北棟2樓心理學系階梯教室",
+"time_raw": "2026 / 12/18（五）13:10 pm – 15:00 pm",
+"date": "2026-12-18",
+"start": [
+13,
+10
+],
+"end": [
+15,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-18",
+"pub": "2026-12-18",
+"v": 2
+},
+"https://bb.ncku.edu.tw/p/406-1019-310335,r1494.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://bb.ncku.edu.tw/p/406-1019-309104,r1497.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "生物科學與科技學院",
+"url": "https://bb.ncku.edu.tw/p/406-1019-309104,r1497.php?Lang=zh-tw",
+"title": "【活動】演講公告 Lifelong growth trajectories of a long-lived tropical conifer: what tree rings reveal about forest dynamics and conservation",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-02",
+"start": [
+11,
+0
+],
+"end": [
+12,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-18",
+"pub": "2026-12-01",
+"v": 2
+},
+"https://bb.ncku.edu.tw/p/406-1019-308147,r1497.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "生物科學與科技學院",
+"url": "https://bb.ncku.edu.tw/p/406-1019-308147,r1497.php?Lang=zh-tw",
+"title": "【活動】社會行為與氣候韌性工作坊",
+"topic": null,
+"speaker": null,
+"place": "國立成功大學力行校區 生命科學大樓 1F 郭士德講堂（891S3）",
+"time_raw": "2026 年 11 月 17 日（二）",
+"date": "2026-11-17",
+"start": [
+9,
+0
+],
+"end": [
+17,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-18",
+"pub": "2026-11-12",
+"v": 2
+},
+"https://medicine.ncku.edu.tw/p/406-1152-310340,r3225.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://medicine.ncku.edu.tw/p/406-1152-310340,r3233.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://phys-med.ncku.edu.tw/p/406-1132-310358,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mt.ncku.edu.tw/p/406-1151-310342,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mt.ncku.edu.tw/p/406-1151-259571,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ais2m.ncku.edu.tw/?action=news&id=2652": {
+"lecture": false
+},
+"https://web.hyd.ncku.edu.tw/?p=19350": {
+"lecture": false
+},
+"https://web.hyd.ncku.edu.tw/?p=19371": {
+"lecture": false
 }
 }
