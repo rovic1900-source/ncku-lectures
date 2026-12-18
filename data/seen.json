@@ -39949,5 +39949,66 @@
 },
 "https://web.hyd.ncku.edu.tw/?p=19331": {
 "lecture": false
+},
+"https://www.phys.ncku.edu.tw/colloquia-detail/1017/": {
+"lecture": true,
+"unit": "物理學系",
+"url": "https://www.phys.ncku.edu.tw/colloquia-detail/1017/",
+"title": "博士候選人公開演講 Entanglement Generation and Quantum Memory Benchmarking in Superconducting Qubits 演講者 : Shih-Hsiang Chao  PhD Candidate   (Department of Physics) 演講地點 : 理學教學新大樓 2F 前沿量子中心演講廳 2027 / 01 / 04 10:00",
+"topic": null,
+"speaker": "Shih-Hsiang Chao PhD Candidate (Department of Physics)",
+"place": "理學教學新大樓 2F 前沿量子中心演講廳",
+"time_raw": "2027 / 01 / 04",
+"date": "2027-01-04",
+"start": [
+10,
+0
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-18",
+"pub": null,
+"v": 2
+},
+"https://ica.ncku.edu.tw/p/406-1105-310327,r3612.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ica.ncku.edu.tw/p/406-1105-310325,r3612.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://isse.ncku.edu.tw/p/406-1216-310328,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://isse.ncku.edu.tw/p/406-1216-310326,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310296,r4151.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "材料科學及工程學系",
+"url": "https://mse.ncku.edu.tw/p/406-1234-310296,r4151.php?Lang=zh-tw",
+"title": "115學年材料系-第十六週 專題研討課程 演講公告 (115年12月21日)",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": "民國 115年 12月 21日(一) 時間：15:20-17:10 地點：成功大學44101協勝發講堂主講人: 陳名一 助理教授 服務機關:國立台南大學材料科學系 題目：沒人可以定義你:從成大出發的荊棘與微光 內容摘要：藉由分享自身的成長經歷以及經驗，說明自身投入教職的原因，並鼓勵學子們對於學科學習探索建立良好的心態，並了解網路對於材料系資訊的本質",
+"date": "2026-12-21",
+"start": [
+15,
+20
+],
+"end": [
+17,
+10
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-18",
+"pub": "2026-12-18",
+"v": 2
 }
 }
