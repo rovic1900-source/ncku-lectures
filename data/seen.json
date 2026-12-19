@@ -40207,5 +40207,52 @@
 },
 "https://web.hyd.ncku.edu.tw/?p=19371": {
 "lecture": false
+},
+"https://www.law.ncku.edu.tw/news_detail.asp?pid=&nid=948": {
+"lecture": true,
+"unit": "法律學系",
+"url": "https://www.law.ncku.edu.tw/news_detail.asp?pid=&nid=948",
+"title": "【國外學者來訪｜學術演講 】2026/12/22  Denial, Deterrence, and Disenchantment: Why Many Never Immigrate  拒絕、嚇阻與幻滅：為何許多人最終未曾移民？",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-22",
+"start": null,
+"end": null,
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…cal Science, NCKU 報名連結 Registration｜ htt…"
+],
+"found": "2026-12-19",
+"pub": null,
+"v": 2
+},
+"https://sname.ncku.edu.tw/%e3%80%90115-2%e5%ad%b8%e6%9c%9f-coursera%e3%80%91%e5%ad%b8%e7%94%9f%e5%80%8b%e4%ba%ba%e5%b8%b3%e8%99%9f%e7%94%b3%e8%ab%8b%e8%b3%87%e8%a8%8a%e8%87%b32027-01-11%ef%bc%88%e4%b8%80%ef%bc%89%e6%88%aa/": {
+"lecture": false
+},
+"https://www.law.ncku.edu.tw/news_detail.asp?nid=948": {
+"lecture": true,
+"unit": "法律學系",
+"url": "https://www.law.ncku.edu.tw/news_detail.asp?nid=948",
+"title": "【國外學者來訪｜學術演講 】2026/12/22  Denial, Deterrence, and Disenchantment: Why Many Never Immigrate  拒絕、嚇阻與幻滅：為何許多人最終未曾移民？",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-22",
+"start": null,
+"end": null,
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…cal Science, NCKU 報名連結 Registration｜ htt…"
+],
+"found": "2026-12-19",
+"pub": null,
+"v": 2
 }
 }
