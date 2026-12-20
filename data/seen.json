@@ -10195,34 +10195,6 @@
 "https://mt.ncku.edu.tw/p/406-1151-307413,r11.php?Lang=zh-tw": {
 "lecture": false
 },
-"https://pharmacy.ncku.edu.tw/p/406-1125-302705,r11.php?Lang=zh-tw": {
-"lecture": true,
-"unit": "藥學系",
-"url": "https://pharmacy.ncku.edu.tw/p/406-1125-302705,r11.php?Lang=zh-tw",
-"title": "【演講公告】歡迎參加「When AI Meets M&S (Modeling and Simulation) in Drug R&D」專題講座",
-"topic": "When AI Meets M&S (Modeling and Simulation) in Drug R&D",
-"speaker": "Liang Zhao, PhD / Professor, Bioengineering, School of Pharmacy, UCSF",
-"place": "醫學院六樓602教室",
-"time_raw": "115年08月21日（五）10:00-12:00",
-"date": "2026-08-21",
-"start": [
-10,
-0
-],
-"end": [
-12,
-0
-],
-"tags": [
-"需報名"
-],
-"notes": [
-"報名：…協辦單位：漢達生技醫藥股份有限公司 報名連結：https://forms.gle…"
-],
-"found": "2026-11-03",
-"pub": "2026-08-07",
-"v": 2
-},
 "https://ibms.ncku.edu.tw/p/406-1196-259016,r3594.php?Lang=zh-tw": {
 "lecture": false
 },
@@ -10928,34 +10900,6 @@
 "notes": [],
 "found": "2026-11-03",
 "pub": "2026-10-07",
-"v": 2
-},
-"https://clpharm.ncku.edu.tw/p/406-1111-302706,r668.php?Lang=zh-tw": {
-"lecture": true,
-"unit": "臨床藥學與藥物科技研究所",
-"url": "https://clpharm.ncku.edu.tw/p/406-1111-302706,r668.php?Lang=zh-tw",
-"title": "【演講公告】歡迎參加「When AI Meets M&S (Modeling and Simulation) in Drug R&D」專題講座",
-"topic": "When AI Meets M&S (Modeling and Simulation) in Drug R&D",
-"speaker": "Liang Zhao, PhD / Professor, Bioengineering, School of Pharmacy, UCSF",
-"place": "醫學院六樓602教室",
-"time_raw": "115年08月21日（五）10:00-12:00",
-"date": "2026-08-21",
-"start": [
-10,
-0
-],
-"end": [
-12,
-0
-],
-"tags": [
-"需報名"
-],
-"notes": [
-"報名：…協辦單位：漢達生技醫藥股份有限公司 報名連結：https://forms.gle…"
-],
-"found": "2026-11-03",
-"pub": null,
 "v": 2
 },
 "https://behmed.ncku.edu.tw/p/406-1167-294771,r11.php?Lang=zh-tw": {
