@@ -40711,5 +40711,148 @@
 },
 "https://ais2m.ncku.edu.tw/?action=news&id=2654": {
 "lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310437,r3765.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310437,r3750.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://twl.ncku.edu.tw/p/406-1143-310442,r668.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://twl.ncku.edu.tw/p/405-1143-310442,c10439.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4249&index=1": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4199&index=3": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4195&index=4": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4194&index=5": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4193&index=6": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4190&index=7": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4189&index=8": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4072&index=10": {
+"lecture": false
+},
+"https://ev.ncku.edu.tw/p/406-1184-310443,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://med.ncku.edu.tw/p/406-1015-310440,r2837.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-310440,r2837.php?Lang=zh-tw",
+"title": "【講座】2026.12.30｜趙英淇（Dr Ying-Chi Chao）博士專題演講－From Mechanistic Discovery to Precision Therapeutics: Targeting Troponin I Phosphorylation to Prevent Diastolic Dysfunction",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-30",
+"start": [
+10,
+30
+],
+"end": [
+12,
+0
+],
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…礎心血管科學與臨床轉譯醫學之整合。 報名網址連結(https://reurl.c…"
+],
+"found": "2026-12-22",
+"pub": "2026-12-22",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-310440,r2041.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-310440,r2041.php?Lang=zh-tw",
+"title": "【講座】2026.12.30｜趙英淇（Dr Ying-Chi Chao）博士專題演講－From Mechanistic Discovery to Precision Therapeutics: Targeting Troponin I Phosphorylation to Prevent Diastolic Dysfunction",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-30",
+"start": [
+10,
+30
+],
+"end": [
+12,
+0
+],
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…礎心血管科學與臨床轉譯醫學之整合。 報名網址連結(https://reurl.c…"
+],
+"found": "2026-12-22",
+"pub": "2026-12-22",
+"v": 2
+},
+"https://mss.ncku.edu.tw/p/406-1202-310448,r3647.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "永續跨域國際碩士學位學程",
+"url": "https://mss.ncku.edu.tw/p/406-1202-310448,r3647.php?Lang=zh-tw",
+"title": "【雙語辦公室】「雙聲對談，解碼 AI 未來」英語 Podcast 競賽開放報名！“Two Voices, Decoding AI Future” English Podcast Competition – Registration Now Open!",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2027-04-11",
+"start": null,
+"end": null,
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…老師。不限科系，歡迎跨系組隊！ § 報名方式 由一位組員擔任代表人，填寫 Goo…"
+],
+"found": "2026-12-22",
+"pub": null,
+"v": 2
+},
+"https://mss.ncku.edu.tw/p/405-1202-310448,c30992.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "永續跨域國際碩士學位學程",
+"url": "https://mss.ncku.edu.tw/p/405-1202-310448,c30992.php?Lang=zh-tw",
+"title": "【雙語辦公室】「雙聲對談，解碼 AI 未來」英語 Podcast 競賽開放報名！“Two Voices, Decoding AI Future” English Podcast Competition – Registration Now Open!",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2027-04-11",
+"start": null,
+"end": null,
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…老師。不限科系，歡迎跨系組隊！ § 報名方式 由一位組員擔任代表人，填寫 Goo…"
+],
+"found": "2026-12-22",
+"pub": null,
+"v": 2
 }
 }
