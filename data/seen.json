@@ -41050,5 +41050,73 @@
 },
 "https://chinese.ncku.edu.tw/p/406-1142-310493,r2070.php?Lang=zh-tw": {
 "lecture": false
+},
+"https://che.ncku.edu.tw/p/412-1220-33333.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-300627,r4071.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-300627,r4074.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310505,r4141.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310505,r4149.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310505,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/13657": {
+"lecture": false
+},
+"https://css.ncku.edu.tw/p/406-1227-310504,r3972.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://icid.ncku.edu.tw/news/seasons-greetings-from-icid-2026": {
+"lecture": false
+},
+"https://up-ncku.tw/115-12-23-01/": {
+"lecture": false
+},
+"https://dbbs.ncku.edu.tw/p/406-1153-310511,r3582.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://medicine.ncku.edu.tw/p/406-1152-310514,r3225.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pharma.ncku.edu.tw/p/406-1233-310502,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pharma.ncku.edu.tw/p/406-1233-310502,r4087.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://up-ncku.tw/category/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e7%ac%ac31%e5%b1%86%e5%9c%8b%e5%9c%9f%e8%a6%8f%e5%8a%83%e8%ab%96%e5%a3%87/": {
+"lecture": true,
+"unit": "都市計劃學系",
+"url": "https://up-ncku.tw/category/%e5%ad%b8%e7%a0%94%e6%88%90%e6%9e%9c/%e7%ac%ac31%e5%b1%86%e5%9c%8b%e5%9c%9f%e8%a6%8f%e5%8a%83%e8%ab%96%e5%a3%87/",
+"title": "第31屆國土規劃論壇",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-23",
+"start": [
+11,
+22
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-23",
+"pub": null,
+"v": 2
+},
+"https://deoh.ncku.edu.tw/p/406-1122-310510,r2356.php?Lang=zh-tw": {
+"lecture": false
 }
 }
