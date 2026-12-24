@@ -8802,32 +8802,6 @@
 "https://neuro-med.ncku.edu.tw/p/406-1131-307466,r11.php?Lang=zh-tw": {
 "lecture": false
 },
-"https://psy-med.ncku.edu.tw/p/406-1128-302901,r1888.php?Lang=zh-tw": {
-"lecture": true,
-"unit": "精神學科",
-"url": "https://psy-med.ncku.edu.tw/p/406-1128-302901,r1888.php?Lang=zh-tw",
-"title": "2026/08/25黃聿斐醫師專題演講:115年度「精神疾病強制鑑定、強制社區治療研討會」",
-"topic": "精神衛生法修法後強制住院新制與精神醫療機構之因應與挑戰",
-"speaker": "黃聿斐 主任/嘉南療養院成癮暨司法精神科",
-"place": "住院大樓12樓B區精神部會議室",
-"time_raw": "2026年08月25日 13:00~15:00",
-"date": "2026-08-25",
-"start": [
-13,
-0
-],
-"end": [
-15,
-0
-],
-"tags": [
-"未註明"
-],
-"notes": [],
-"found": "2026-11-03",
-"pub": null,
-"v": 2
-},
 "https://deoh.ncku.edu.tw/p/406-1122-279007,r2356.php?Lang=zh-tw": {
 "lecture": false
 },
@@ -10904,26 +10878,6 @@
 },
 "https://behmed.ncku.edu.tw/p/406-1167-294771,r11.php?Lang=zh-tw": {
 "lecture": false
-},
-"https://ais2m.ncku.edu.tw/?action=news&id=2484": {
-"lecture": true,
-"unit": "智慧半導體及永續製造學院",
-"url": "https://ais2m.ncku.edu.tw/?action=news&id=2484",
-"title": "【課程資訊】115學年度第1學期「專題討論」演講場次公告",
-"topic": null,
-"speaker": null,
-"place": null,
-"time_raw": null,
-"date": "2026-08-25",
-"start": null,
-"end": null,
-"tags": [
-"未註明"
-],
-"notes": [],
-"found": "2026-11-03",
-"pub": "2026-10-22",
-"v": 2
 },
 "https://med.ncku.edu.tw/p/406-1015-306069,r2041.php?Lang=zh-tw": {
 "lecture": true,
@@ -41117,6 +41071,15 @@
 "v": 2
 },
 "https://deoh.ncku.edu.tw/p/406-1122-310510,r2356.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://dbbs.ncku.edu.tw/p/406-1153-310534,r1753.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://web.hyd.ncku.edu.tw/?p=19411": {
+"lecture": false
+},
+"https://web.hyd.ncku.edu.tw/?p=19407": {
 "lecture": false
 }
 }
