@@ -41081,5 +41081,105 @@
 },
 "https://web.hyd.ncku.edu.tw/?p=19407": {
 "lecture": false
+},
+"https://www.phys.ncku.edu.tw/news-detail/1246/": {
+"lecture": false
+},
+"https://earth.ncku.edu.tw/p/406-1134-310565,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://earth.ncku.edu.tw/p/406-1134-310565,r3290.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-293883,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-259023,r2729.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-252799,r2729.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-250878,r2729.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://cpd.ncku.edu.tw/p/406-1021-310571,r3277.php?Lang=zh-tw": {
+"lecture": false,
+"reason": "no date"
+},
+"https://cpd.ncku.edu.tw/p/406-1021-310569,r3277.php?Lang=zh-tw": {
+"lecture": false,
+"reason": "no date"
+},
+"https://cpd.ncku.edu.tw/p/406-1021-310568,r3277.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "規劃與設計學院",
+"url": "https://cpd.ncku.edu.tw/p/406-1021-310568,r3277.php?Lang=zh-tw",
+"title": "【學院研究日】《設計未來・跨域創新》系列講座｜《設計研究的理論與實踐之典範遷移》",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-03",
+"start": null,
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-24",
+"pub": null,
+"v": 2
+},
+"https://cpd.ncku.edu.tw/p/406-1021-310571,r3272.php?Lang=zh-tw": {
+"lecture": false,
+"reason": "no date"
+},
+"https://cpd.ncku.edu.tw/p/406-1021-310569,r3272.php?Lang=zh-tw": {
+"lecture": false,
+"reason": "no date"
+},
+"https://cpd.ncku.edu.tw/p/406-1021-310568,r3272.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "規劃與設計學院",
+"url": "https://cpd.ncku.edu.tw/p/406-1021-310568,r3272.php?Lang=zh-tw",
+"title": "【學院研究日】《設計未來・跨域創新》系列講座｜《設計研究的理論與實踐之典範遷移》",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-03",
+"start": null,
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-24",
+"pub": null,
+"v": 2
+},
+"https://cpd.ncku.edu.tw/p/405-1021-310571,c28374.php?Lang=zh-tw": {
+"lecture": false,
+"reason": "no date"
+},
+"https://cpd.ncku.edu.tw/p/405-1021-310569,c28374.php?Lang=zh-tw": {
+"lecture": false,
+"reason": "no date"
+},
+"https://nursing.ncku.edu.tw/p/406-1106-310550,r988.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iog.ncku.edu.tw/p/406-1169-310562,r2694.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iog.ncku.edu.tw/p/405-1169-310562,c23041.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://web.inhmm.ncku.edu.tw/?m=202612": {
+"lecture": false
+},
+"https://web1.iotma.ncku.edu.tw/?p=1869": {
+"lecture": false
 }
 }
