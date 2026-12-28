@@ -41294,5 +41294,314 @@
 },
 "https://neuro-med.ncku.edu.tw/p/406-1131-310591,r2003.php?Lang=zh-tw": {
 "lecture": false
+},
+"https://mapd.ncku.edu.tw/p/406-1145-310624,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://twl.ncku.edu.tw/p/406-1143-310633,r668.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://twl.ncku.edu.tw/p/405-1143-310633,c10439.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310641,r3765.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310630,r3765.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310628,r3765.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310641,r3749.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310630,r3750.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://dps.ncku.edu.tw/p/406-1174-310626,r2882.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310628,r3750.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310641,r3754.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2307&index=1": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2294&index=2": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2292&index=3": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2289&index=4": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2264&index=5": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2253&index=6": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2247&index=7": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2240&index=8": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2245&index=9": {
+"lecture": false
+},
+"https://www.liberal.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2236&index=10": {
+"lecture": false
+},
+"https://tcm.ncku.edu.tw/p/412-1172-33130.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://tcm.ncku.edu.tw/p/412-1172-33131.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://tcm.ncku.edu.tw/p/412-1172-33132.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://tcm.ncku.edu.tw/p/412-1172-33133.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://tcm.ncku.edu.tw/p/412-1172-33181.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-294389,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-310637,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-294389,r3716.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-310637,r3716.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://bme.ncku.edu.tw/p/406-1101-310614,r2350.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://bme.ncku.edu.tw/p/406-1101-310614,r2323.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://geomatics.ncku.edu.tw/p/406-1225-310621,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310609,r4071.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://geomatics.ncku.edu.tw/p/406-1225-310621,r3944.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-288894,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-249864,r2729.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-167346,r2729.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/13658": {
+"lecture": true,
+"unit": "資訊工程學系",
+"url": "https://www.csie.ncku.edu.tw/zh-hant/news/13658",
+"title": "資工與醫資導論、seminar要補次數的同學請注意",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-28",
+"start": [
+15,
+46
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-29",
+"pub": "2026-12-28",
+"v": 2
+},
+"https://ibdpe.ncku.edu.tw/p/406-1103-249864,r2730.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://psychology.ncku.edu.tw/p/406-1235-310639,r4190.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://psychology.ncku.edu.tw/p/406-1235-310638,r4190.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://up-ncku.tw/115-12-28-02/": {
+"lecture": false
+},
+"https://web.hyd.ncku.edu.tw/?p=19431": {
+"lecture": false
+},
+"https://itps.ncku.edu.tw/p/406-1148-310617,r11.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "熱帶植物與微生物科學研究所",
+"url": "https://itps.ncku.edu.tw/p/406-1148-310617,r11.php?Lang=zh-tw",
+"title": "【演講】國立成功大學生命科學系謝若微博士 — Beyond the DNA Sequence: Plant Stress Responses from Epigenomes to Single-Cell and Spatial Omics",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-29",
+"start": [
+13,
+30
+],
+"end": [
+15,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-29",
+"pub": null,
+"v": 2
+},
+"https://itps.ncku.edu.tw/p/405-1148-310617,c82.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "熱帶植物與微生物科學研究所",
+"url": "https://itps.ncku.edu.tw/p/405-1148-310617,c82.php?Lang=zh-tw",
+"title": "【演講】國立成功大學生命科學系謝若微博士 — Beyond the DNA Sequence: Plant Stress Responses from Epigenomes to Single-Cell and Spatial Omics",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-29",
+"start": [
+13,
+30
+],
+"end": [
+15,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-29",
+"pub": null,
+"v": 2
+},
+"https://micimmun.ncku.edu.tw/p/406-1119-310606,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://medicine.ncku.edu.tw/p/406-1152-310616,r3225.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學系",
+"url": "https://medicine.ncku.edu.tw/p/406-1152-310616,r3225.php?Lang=zh-tw",
+"title": "【轉知】2026AMEE系列課程分享會(8)",
+"topic": null,
+"speaker": "醫學生 陳怡妤/陳若綺",
+"place": "醫學院四樓大會議室",
+"time_raw": null,
+"date": "2027-01-13",
+"start": [
+8,
+0
+],
+"end": [
+9,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-29",
+"pub": "2026-12-28",
+"v": 2
+},
+"https://micimmun.ncku.edu.tw/p/405-1119-310606,c83.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://medicine.ncku.edu.tw/p/406-1152-310616,r3487.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學系",
+"url": "https://medicine.ncku.edu.tw/p/406-1152-310616,r3487.php?Lang=zh-tw",
+"title": "【轉知】2026AMEE系列課程分享會(8)",
+"topic": null,
+"speaker": "醫學生 陳怡妤/陳若綺",
+"place": "醫學院四樓大會議室",
+"time_raw": null,
+"date": "2027-01-13",
+"start": [
+8,
+0
+],
+"end": [
+9,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-29",
+"pub": "2026-12-28",
+"v": 2
+},
+"https://nursing.ncku.edu.tw/p/406-1106-310634,r988.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://nursing.ncku.edu.tw/p/406-1106-310635,r988.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://clpharm.ncku.edu.tw/p/406-1111-310610,r2185.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://clpharm.ncku.edu.tw/p/406-1111-310610,r668.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pt.ncku.edu.tw/p/406-1178-310623,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pt.ncku.edu.tw/p/406-1178-310623,r2868.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ahs.ncku.edu.tw/p/406-1129-310644,r1793.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ahs.ncku.edu.tw/p/406-1129-310644,r2310.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ahs.ncku.edu.tw/p/406-1129-310644,r2320.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ibms.ncku.edu.tw/p/406-1196-310608,r3185.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "基礎醫學研究所",
+"url": "https://ibms.ncku.edu.tw/p/406-1196-310608,r3185.php?Lang=zh-tw",
+"title": "【公告】115學年度第一學期博士班研究生畢業論文公開演講暨學位考試",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-28",
+"start": null,
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-29",
+"pub": "2026-12-28",
+"v": 2
 }
 }
