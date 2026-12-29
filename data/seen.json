@@ -41681,5 +41681,144 @@
 },
 "https://nursing.ncku.edu.tw/p/406-1106-310659,r988.php?Lang=zh-tw": {
 "lecture": false
+},
+"https://iim.ncku.edu.tw/p/406-1138-310685,r2182.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iim.ncku.edu.tw/p/406-1138-310685,r2130.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iim.ncku.edu.tw/p/406-1138-310685,r2133.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iim.ncku.edu.tw/p/405-1138-310685,c19379.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pehl.ncku.edu.tw/p/406-1136-310677,r3115.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pehl.ncku.edu.tw/p/406-1136-310677,r1044.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-279644,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-279644,r3716.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310691,r4071.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310670,r4071.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310691,r4155.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310683,r4151.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "材料科學及工程學系",
+"url": "https://mse.ncku.edu.tw/p/406-1234-310683,r4151.php?Lang=zh-tw",
+"title": "115學年材料系-第十七週 專題研討課程 演講公告 (115年12月31日)",
+"topic": "超越週期性：原子有序化的幾何、動力學與工程設計",
+"speaker": "黃中人 助理教授",
+"place": "成功大學44101協勝發講堂",
+"time_raw": "民國 115年 12月31日(四)",
+"date": "2026-12-31",
+"start": [
+15,
+20
+],
+"end": [
+17,
+10
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-29",
+"pub": "2026-12-21",
+"v": 2
+},
+"https://civil.ncku.edu.tw/p/406-1232-310670,r4155.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310683,r4147.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "材料科學及工程學系",
+"url": "https://mse.ncku.edu.tw/p/406-1234-310683,r4147.php?Lang=zh-tw",
+"title": "115學年材料系-第十七週 專題研討課程 演講公告 (115年12月31日)",
+"topic": "超越週期性：原子有序化的幾何、動力學與工程設計",
+"speaker": "黃中人 助理教授",
+"place": "成功大學44101協勝發講堂",
+"time_raw": "民國 115年 12月31日(四)",
+"date": "2026-12-31",
+"start": [
+15,
+20
+],
+"end": [
+17,
+10
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-29",
+"pub": "2026-12-21",
+"v": 2
+},
+"https://www.polsci.ncku.edu.tw/news_detail.asp?pid=4&nid=764": {
+"lecture": false
+},
+"https://www.polsci.ncku.edu.tw/news_detail.asp?nid=764": {
+"lecture": false
+},
+"https://imis.ncku.edu.tw/p/406-1156-310556,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://icid.ncku.edu.tw/news/smu-workshop-recap-2026": {
+"lecture": false
+},
+"https://technoart.ncku.edu.tw/p/406-1157-310687,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://psychology.ncku.edu.tw/p/406-1235-310669,r4190.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://micimmun.ncku.edu.tw/p/406-1119-310684,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://micimmun.ncku.edu.tw/p/405-1119-310684,c83.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mt.ncku.edu.tw/p/406-1151-310708,r1705.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mt.ncku.edu.tw/p/406-1151-310708,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ais2m.ncku.edu.tw/?action=news&id=2664": {
+"lecture": false
+},
+"https://dfsr.ncku.edu.tw/p/406-1228-310697,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://dfsr.ncku.edu.tw/p/406-1228-310697,r4066.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pt.ncku.edu.tw/p/406-1178-310672,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pt.ncku.edu.tw/p/406-1178-310671,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pt.ncku.edu.tw/p/406-1178-310672,r2872.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pt.ncku.edu.tw/p/406-1178-310671,r2872.php?Lang=zh-tw": {
+"lecture": false
 }
 }
