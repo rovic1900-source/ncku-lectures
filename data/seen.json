@@ -41820,5 +41820,214 @@
 },
 "https://pt.ncku.edu.tw/p/406-1178-310671,r2872.php?Lang=zh-tw": {
 "lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310715,r3765.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310715,r3750.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://tcm.ncku.edu.tw/p/406-1172-310713,r2874.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4253&index=1": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=2247&index=2": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4111&index=3": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=3892&index=4": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=3591&index=5": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=3260&index=6": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=3096&index=7": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=3084&index=8": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=3065&index=9": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=3035&index=10": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=784&index=1": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=783&index=2": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=782&index=3": {
+"lecture": true,
+"unit": "IMBA",
+"url": "https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=782&index=3",
+"title": "IMBA 專題講座｜加密貨幣的潛在風險",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-08",
+"start": null,
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-30",
+"pub": "2026-12-08",
+"v": 2
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=780&index=4": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=778&index=5": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=775&index=6": {
+"lecture": true,
+"unit": "IMBA",
+"url": "https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=775&index=6",
+"title": "演講活動｜林欽和副教授專題演講",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-11-24",
+"start": null,
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-30",
+"pub": "2026-11-24",
+"v": 2
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=773&index=7": {
+"lecture": true,
+"unit": "IMBA",
+"url": "https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=773&index=7",
+"title": "【專題演講公告】:Trade Sanctions and the Margins of International Trade",
+"topic": null,
+"speaker": null,
+"place": "Building of Management, Room 62201 (2nd Floor)",
+"time_raw": null,
+"date": "2026-11-17",
+"start": [
+14,
+0
+],
+"end": [
+16,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-30",
+"pub": "2026-11-17",
+"v": 2
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=771&index=8": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=770&index=9": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310717,r4074.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=766&index=10": {
+"lecture": true,
+"unit": "IMBA",
+"url": "https://imba.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=766&index=10",
+"title": "【專題演講公告】: Complex and Critical: AI Delegation in Supplier Selection",
+"topic": "Complex and Critical: AI Delegation in Supplier Selection",
+"speaker": null,
+"place": "62201教室",
+"time_raw": "2026年10月16日（星期五）14:00–16:00",
+"date": "2026-10-16",
+"start": [
+14,
+0
+],
+"end": [
+16,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2026-12-30",
+"pub": "2026-10-06",
+"v": 2
+},
+"https://mse.ncku.edu.tw/p/406-1234-310718,r4141.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310709,r4141.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310709,r4149.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310718,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.ee.ncku.edu.tw/announcement_content.php?ann_id=4561": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310709,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ice.ee.ncku.edu.tw/announcement_content.php?ann_id=4561": {
+"lecture": false
+},
+"https://ime.ee.ncku.edu.tw/announcement_content.php?ann_id=4561": {
+"lecture": false
+},
+"https://csi.ee.ncku.edu.tw/announcement_content.php?ann_id=4561": {
+"lecture": false
+},
+"https://nice.ee.ncku.edu.tw/announcement_content.php?ann_id=4561": {
+"lecture": false
+},
+"https://www.law.ncku.edu.tw/news_detail.asp?pid=&nid=951": {
+"lecture": false
+},
+"https://www.law.ncku.edu.tw/news_detail.asp?pid=&nid=950": {
+"lecture": false
+},
+"https://dbbs.ncku.edu.tw/p/406-1153-310689,r1757.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://dbbs.ncku.edu.tw/p/406-1153-310690,r1757.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://imm-med.ncku.edu.tw/p/406-1173-310712,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://computing.ncku.edu.tw/p/406-1138-220169,r272.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://computing.ncku.edu.tw/p/406-1138-220170,r272.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://computing.ncku.edu.tw/p/406-1138-220169,r302.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://computing.ncku.edu.tw/p/406-1138-220170,r302.php?Lang=zh-tw": {
+"lecture": false
 }
 }
