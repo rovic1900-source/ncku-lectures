@@ -42029,5 +42029,213 @@
 },
 "https://computing.ncku.edu.tw/p/406-1138-220170,r302.php?Lang=zh-tw": {
 "lecture": false
+},
+"https://mp.ncku.edu.tw/en/?utm_campaign=program_apply&utm_content=department-of-resource-engineering-2&utm_medium=referral&utm_source=globaladmissions": {
+"lecture": false
+},
+"https://www.es.ncku.edu.tw/esncku/zh/news/2513": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310739,r4071.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310734,r4071.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-310742,r3717.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310734,r4192.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://che.ncku.edu.tw/p/406-1220-310742,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310739,r4072.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310725,r4141.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://bme.ncku.edu.tw/p/406-1101-310745,r2350.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://bme.ncku.edu.tw/p/406-1101-310745,r4221.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310725,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://emgp.ncku.edu.tw/p/406-1164-310602,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://emgp.ncku.edu.tw/p/406-1164-310601,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://eecs.ncku.edu.tw/p/406-1020-310731,r2615.php?Lang=zh-tw": {
+"lecture": false,
+"reason": "no date"
+},
+"https://eecs.ncku.edu.tw/p/406-1020-310731,r668.php?Lang=zh-tw": {
+"lecture": false,
+"reason": "no date"
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/13660": {
+"lecture": false
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/13661": {
+"lecture": false
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/13659": {
+"lecture": false
+},
+"https://psychology.ncku.edu.tw/p/406-1235-310756,r4187.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://psychology.ncku.edu.tw/p/406-1235-310746,r4187.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://psychology.ncku.edu.tw/p/406-1235-310756,r4190.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://psychology.ncku.edu.tw/p/405-1235-310756,c32500.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://psychology.ncku.edu.tw/p/405-1235-310746,c32500.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ide.ncku.edu.tw/p/406-1160-310729,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ide.ncku.edu.tw/p/406-1160-310729,r2404.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://biochem.ncku.edu.tw/p/406-1117-310740,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://micimmun.ncku.edu.tw/p/406-1119-310723,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://micimmun.ncku.edu.tw/p/405-1119-310723,c83.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://med.ncku.edu.tw/p/406-1015-310767,r2837.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-310767,r2837.php?Lang=zh-tw",
+"title": "【奈米醫學研究中心 特別演講】116.1.12 (Tue) 10:00日本山口大學Prof. Michihiro Nakamura蒞臨演講",
+"topic": "Organosilica Nanoparticles for Biomedical Applications: Design, Functionalization, and Cellular Interactions",
+"speaker": "Prof. Michihiro Nakamura (Department of Organ Anatomy & NANOMEDICINE, Yamaguchi University, Japan)",
+"place": "成大醫院門診大樓7樓7027教室",
+"time_raw": "116/1/12 (Tue) 10:00-11:00",
+"date": "2027-01-12",
+"start": [
+10,
+0
+],
+"end": [
+11,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-30",
+"pub": "2026-12-30",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-310766,r2837.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-310766,r2837.php?Lang=zh-tw",
+"title": "【奈米醫學研究中心 特別演講】116.1.11 (Mon) 16:00日本京都大學Prof. Shiroh Futaki及北海道大學Prof. Hideyoshi Harashima蒞臨演講",
+"topic": "Chemical and Biological Aspects of Peptide-mediated Protein Delivery into Cells",
+"speaker": "Prof. Shiroh Futaki (Graduate School of Pharmaceutical Sciences, Kyoto University, Japan)",
+"place": "成大醫院門診大樓7樓7027教室",
+"time_raw": "116/1/11 (Mon) 16:00-16:50",
+"date": "2027-01-11",
+"start": [
+16,
+0
+],
+"end": [
+16,
+50
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-30",
+"pub": "2026-12-30",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-310765,r2837.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://med.ncku.edu.tw/p/406-1015-310767,r2041.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-310767,r2041.php?Lang=zh-tw",
+"title": "【奈米醫學研究中心 特別演講】116.1.12 (Tue) 10:00日本山口大學Prof. Michihiro Nakamura蒞臨演講",
+"topic": "Organosilica Nanoparticles for Biomedical Applications: Design, Functionalization, and Cellular Interactions",
+"speaker": "Prof. Michihiro Nakamura (Department of Organ Anatomy & NANOMEDICINE, Yamaguchi University, Japan)",
+"place": "成大醫院門診大樓7樓7027教室",
+"time_raw": "116/1/12 (Tue) 10:00-11:00",
+"date": "2027-01-12",
+"start": [
+10,
+0
+],
+"end": [
+11,
+0
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-30",
+"pub": "2026-12-30",
+"v": 2
+},
+"https://med.ncku.edu.tw/p/406-1015-310766,r2041.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學院",
+"url": "https://med.ncku.edu.tw/p/406-1015-310766,r2041.php?Lang=zh-tw",
+"title": "【奈米醫學研究中心 特別演講】116.1.11 (Mon) 16:00日本京都大學Prof. Shiroh Futaki及北海道大學Prof. Hideyoshi Harashima蒞臨演講",
+"topic": "Chemical and Biological Aspects of Peptide-mediated Protein Delivery into Cells",
+"speaker": "Prof. Shiroh Futaki (Graduate School of Pharmaceutical Sciences, Kyoto University, Japan)",
+"place": "成大醫院門診大樓7樓7027教室",
+"time_raw": "116/1/11 (Mon) 16:00-16:50",
+"date": "2027-01-11",
+"start": [
+16,
+0
+],
+"end": [
+16,
+50
+],
+"tags": [
+"開放"
+],
+"notes": [],
+"found": "2026-12-30",
+"pub": "2026-12-30",
+"v": 2
+},
+"https://mt.ncku.edu.tw/p/406-1151-310732,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://web.hyd.ncku.edu.tw/?p=19445": {
+"lecture": false
+},
+"https://mss.ncku.edu.tw/p/406-1202-310692,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mss.ncku.edu.tw/p/405-1202-310692,c30287.php?Lang=zh-tw": {
+"lecture": false
 }
 }
