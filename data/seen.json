@@ -42235,5 +42235,131 @@
 },
 "https://clpharm.ncku.edu.tw/p/406-1111-310800,r668.php?Lang=zh-tw": {
 "lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310807,r3765.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310806,r3765.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310807,r3750.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/406-1221-310806,r3750.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4254&index=1": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4251&index=2": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4197&index=3": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4161&index=4": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4160&index=5": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4121&index=6": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4117&index=7": {
+"lecture": true,
+"unit": "會計學系暨財務金融研究所",
+"url": "https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4117&index=7",
+"title": "【活動】本系舉辦2026會計永續發展趨勢論壇暨《會計審計論叢》專刊研討會(報名截止日為11/1)",
+"topic": null,
+"speaker": null,
+"place": "國立成功大學光復校區會計學系系館二樓63210、63211教室(GoogleMap)",
+"time_raw": "115年11月13日(五)10:00-17:00",
+"date": "2026-11-13",
+"start": [
+10,
+0
+],
+"end": [
+17,
+0
+],
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…勢論壇暨《會計審計論叢》專刊研討會(報名截止日為11/1) ::: 系辦公告 學…"
+],
+"found": "2026-12-31",
+"pub": "2026-10-10",
+"v": 2
+},
+"https://iim.ncku.edu.tw/p/406-1138-310821,r2182.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4116&index=8": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4105&index=9": {
+"lecture": false
+},
+"https://www.acc.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=4101&index=10": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310825,r4076.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/speeches": {
+"lecture": true,
+"unit": "資訊工程學系",
+"url": "https://www.csie.ncku.edu.tw/zh-hant/news/speeches",
+"title": "演講及活動資訊",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-11",
+"start": null,
+"end": null,
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…odcast Competition報名開跑啦！ 2026.12.14 一般…"
+],
+"found": "2026-12-31",
+"pub": null,
+"v": 2
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/13663": {
+"lecture": false
+},
+"https://www.csie.ncku.edu.tw/zh-hant/news/13662": {
+"lecture": false
+},
+"https://www.imi.ncku.edu.tw/zh-hant/news/394": {
+"lecture": false
+},
+"https://up-ncku.tw/115-12-21-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-10-17-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-10-15-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-09-17-02/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-07-23-01/": {
+"lecture": false
+},
+"https://up-ncku.tw/115-12-31-01/": {
+"lecture": false
+},
+"https://mt.ncku.edu.tw/p/406-1151-310860,r11.php?Lang=zh-tw": {
+"lecture": false
 }
 }
