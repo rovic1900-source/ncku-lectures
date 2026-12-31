@@ -4329,29 +4329,6 @@
 "lecture": false,
 "reason": "no date"
 },
-"https://www.csie.ncku.edu.tw/zh-hant/news/speeches": {
-"lecture": true,
-"unit": "資訊工程學系",
-"url": "https://www.csie.ncku.edu.tw/zh-hant/news/speeches",
-"title": "演講及活動資訊",
-"topic": null,
-"speaker": null,
-"place": null,
-"time_raw": null,
-"date": "2026-09-01",
-"start": [
-10,
-0
-],
-"end": null,
-"tags": [
-"未註明"
-],
-"notes": [],
-"found": "2026-11-03",
-"pub": null,
-"v": 2
-},
 "https://www.csie.ncku.edu.tw/zh-hant/links/other": {
 "lecture": false
 },
@@ -4477,32 +4454,6 @@
 "https://www.imi.ncku.edu.tw/zh-hant/activities/graduationExhibit": {
 "lecture": false
 },
-"https://www.csie.ncku.edu.tw/zh-hant/news/13562": {
-"lecture": true,
-"unit": "資訊工程學系",
-"url": "https://www.csie.ncku.edu.tw/zh-hant/news/13562",
-"title": "115學年度第一學期學術演講(seminar)計劃表",
-"topic": null,
-"speaker": null,
-"place": null,
-"time_raw": null,
-"date": "2026-09-01",
-"start": [
-14,
-30
-],
-"end": [
-16,
-0
-],
-"tags": [
-"開放"
-],
-"notes": [],
-"found": "2026-11-03",
-"pub": "2026-09-01",
-"v": 2
-},
 "https://che.ncku.edu.tw/p/406-1220-287718,r3717.php?Lang=zh-tw": {
 "lecture": false
 },
@@ -4626,29 +4577,6 @@
 "https://www.ee.ncku.edu.tw/announcement_content.php?ann_id=4455": {
 "lecture": false,
 "reason": "stale"
-},
-"https://www.imi.ncku.edu.tw/zh-hant/news/385": {
-"lecture": true,
-"unit": "醫學資訊研究所",
-"url": "https://www.imi.ncku.edu.tw/zh-hant/news/385",
-"title": "115學年度第一學期學術演講(seminar)計劃表",
-"topic": null,
-"speaker": null,
-"place": null,
-"time_raw": null,
-"date": "2026-09-01",
-"start": [
-13,
-41
-],
-"end": null,
-"tags": [
-"未註明"
-],
-"notes": [],
-"found": "2026-11-03",
-"pub": "2026-09-01",
-"v": 2
 },
 "https://www.csie.ncku.edu.tw/zh-hant/news/13604": {
 "lecture": true,
@@ -8371,31 +8299,6 @@
 },
 "https://mse.ncku.edu.tw/p/406-1234-301744,r4147.php?Lang=zh-tw": {
 "lecture": false
-},
-"https://www.up.ncku.edu.tw/115-09-01-01/": {
-"lecture": true,
-"unit": "都市計劃學系",
-"url": "https://www.up.ncku.edu.tw/115-09-01-01/",
-"title": "【工作坊】15分鐘城市研究工作坊｜歡迎報名參加",
-"topic": null,
-"speaker": null,
-"place": null,
-"time_raw": null,
-"date": "2026-09-01",
-"start": [
-13,
-57
-],
-"end": null,
-"tags": [
-"需報名"
-],
-"notes": [
-"報名：…工作坊】15分鐘城市研究工作坊｜歡迎報名參加…"
-],
-"found": "2026-11-03",
-"pub": "2026-09-01",
-"v": 2
 },
 "https://phys-med.ncku.edu.tw/p/406-1132-275621,r1945.php?Lang=zh-tw": {
 "lecture": false
@@ -36929,31 +36832,6 @@
 "pub": "2026-09-05",
 "v": 2
 },
-"https://up-ncku.tw/115-09-01-01/": {
-"lecture": true,
-"unit": "都市計劃學系",
-"url": "https://up-ncku.tw/115-09-01-01/",
-"title": "【工作坊】15分鐘城市研究工作坊｜歡迎報名參加",
-"topic": null,
-"speaker": null,
-"place": null,
-"time_raw": null,
-"date": "2026-09-01",
-"start": [
-13,
-57
-],
-"end": null,
-"tags": [
-"需報名"
-],
-"notes": [
-"報名：…工作坊】15分鐘城市研究工作坊｜歡迎報名參加…"
-],
-"found": "2026-12-10",
-"pub": "2026-09-01",
-"v": 2
-},
 "https://up-ncku.tw/115-09-29-02/": {
 "lecture": false
 },
@@ -42236,6 +42114,126 @@
 "lecture": false
 },
 "https://mss.ncku.edu.tw/p/405-1202-310692,c30287.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/403-1221-3757-1.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/412-1221-30808.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/412-1221-30970.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/412-1221-32346.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/412-1221-30903.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/412-1221-30804.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/412-1221-30888.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/412-1221-31811.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/412-1221-31730.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/p/412-1221-31780.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://math.ncku.edu.tw/index.php?Lang=en": {
+"lecture": false
+},
+"https://flld.ncku.edu.tw/p/406-1165-297535,r2588.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://flld.ncku.edu.tw/p/405-1165-288098,c22490.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iim.ncku.edu.tw/p/406-1138-224333,r2134.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iim.ncku.edu.tw/p/406-1138-197787,r2134.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iim.ncku.edu.tw/p/406-1138-211524,r2134.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pehl.ncku.edu.tw/p/403-1136-1046-1.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://iim.ncku.edu.tw/p/406-1138-255371,r2135.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310804,r4071.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310771,r4141.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://mse.ncku.edu.tw/p/406-1234-310771,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310802,r4071.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.ee.ncku.edu.tw/announcement_content.php?ann_id=4563": {
+"lecture": false
+},
+"https://www.ee.ncku.edu.tw/announcement_content.php?ann_id=4562": {
+"lecture": false
+},
+"https://civil.ncku.edu.tw/p/406-1232-310804,r4072.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://ice.ee.ncku.edu.tw/announcement_content.php?ann_id=4563": {
+"lecture": false
+},
+"https://ice.ee.ncku.edu.tw/announcement_content.php?ann_id=4562": {
+"lecture": false
+},
+"https://ime.ee.ncku.edu.tw/announcement_content.php?ann_id=4563": {
+"lecture": false
+},
+"https://ime.ee.ncku.edu.tw/announcement_content.php?ann_id=4562": {
+"lecture": false
+},
+"https://csi.ee.ncku.edu.tw/announcement_content.php?ann_id=4563": {
+"lecture": false
+},
+"https://csi.ee.ncku.edu.tw/announcement_content.php?ann_id=4562": {
+"lecture": false
+},
+"https://nice.ee.ncku.edu.tw/announcement_content.php?ann_id=4563": {
+"lecture": false
+},
+"https://nice.ee.ncku.edu.tw/announcement_content.php?ann_id=4562": {
+"lecture": false
+},
+"https://ide.ncku.edu.tw/p/406-1160-294265,r2404.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://phys-med.ncku.edu.tw/p/406-1132-291298,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://phys-med.ncku.edu.tw/p/406-1132-291201,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://phys-med.ncku.edu.tw/p/406-1132-291145,r11.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://phys-med.ncku.edu.tw/p/406-1132-234421,r1945.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://clpharm.ncku.edu.tw/p/406-1111-310800,r2185.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://clpharm.ncku.edu.tw/p/406-1111-310800,r668.php?Lang=zh-tw": {
 "lecture": false
 }
 }
