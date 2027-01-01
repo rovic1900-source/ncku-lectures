@@ -42361,5 +42361,355 @@
 },
 "https://mt.ncku.edu.tw/p/406-1151-310860,r11.php?Lang=zh-tw": {
 "lecture": false
+},
+"https://science.ncku.edu.tw/p/406-1016-290554,r2342.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "理學院",
+"url": "https://science.ncku.edu.tw/p/406-1016-290554,r2342.php?Lang=zh-tw",
+"title": "【理學論壇】Dr. Elizabeth Rampe -火星礦物鑑別與詮釋：方法、分析與地質歷史(12/11 15:20-17:00)",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-11",
+"start": [
+15,
+20
+],
+"end": [
+17,
+0
+],
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…講地點】理學教學大樓36102室 【報名資訊】 請於12月11日(四)中午1…"
+],
+"found": "2027-01-01",
+"pub": "2025-11-27",
+"v": 2
+},
+"https://science.ncku.edu.tw/p/406-1016-287079,r2342.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "理學院",
+"url": "https://science.ncku.edu.tw/p/406-1016-287079,r2342.php?Lang=zh-tw",
+"title": "【理學論壇】柯約瑟總裁-人生與事業(10/9 15:30-17:00)",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-10-09",
+"start": [
+15,
+30
+],
+"end": [
+17,
+0
+],
+"tags": [
+"開放",
+"需報名"
+],
+"notes": [
+"報名：…學教學大樓(化學館)36202室 【報名資訊】 請於10月8日(三)中午前至…"
+],
+"found": "2027-01-01",
+"pub": "2025-09-08",
+"v": 2
+},
+"https://management.ncku.edu.tw/p/406-1017-289112,r2377.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "管理學院",
+"url": "https://management.ncku.edu.tw/p/406-1017-289112,r2377.php?Lang=zh-tw",
+"title": "【Workshop】11/24(一)10:30人工智慧與金融科技",
+"topic": "AI and Fintech Research（人工智慧與金融科技）",
+"speaker": null,
+"place": "成大會計系暨財金所館四樓 63404 教室",
+"time_raw": "11 月 24 日（星期一）10:30–12:00",
+"date": "2026-11-24",
+"start": [
+10,
+30
+],
+"end": [
+12,
+0
+],
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…至 11 月 14 日（星期五）止 報名連結：https://activity.…"
+],
+"found": "2027-01-01",
+"pub": "2025-10-28",
+"v": 2
+},
+"https://pehl.ncku.edu.tw/p/406-1136-223148,r3115.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://pehl.ncku.edu.tw/p/403-1136-1045-1.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://www.phys.ncku.edu.tw/colloquia-detail/976__12/": {
+"lecture": true,
+"unit": "物理學系",
+"url": "https://www.phys.ncku.edu.tw/colloquia-detail/976__12/",
+"title": "凝態物理seminar Quantum Transport in Buckled Graphene Superlattices 演講者 : Che-Pin Hsu (許哲彬), PhD student  -   (-) 演講地點 : 理學教學新大樓物理系 5F 多功能交誼廳 2027 / 01 / 06 16:15",
+"topic": null,
+"speaker": "Che-Pin Hsu (許哲彬), PhD student - (-)",
+"place": "理學教學新大樓物理系 5F 多功能交誼廳",
+"time_raw": "2027 / 01 / 06",
+"date": "2027-01-06",
+"start": [
+16,
+15
+],
+"end": null,
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2027-01-01",
+"pub": null,
+"v": 2
+},
+"https://stat.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=1049&index=13": {
+"lecture": true,
+"unit": "統計與資料科學學系",
+"url": "https://stat.ncku.edu.tw/index.php?option=module&lang=cht&task=pageinfo&id=1049&index=13",
+"title": "【新開課程，機會難得，歡迎選修】石瑜客座特聘講座111-1開授「高等生物統計學-以新冠肺炎研究數據為例」(開放google表單登記加選)",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-22",
+"start": [
+18,
+0
+],
+"end": [
+20,
+30
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2027-01-01",
+"pub": "2022-09-14",
+"v": 2
+},
+"https://medicine.ncku.edu.tw/p/406-1152-276185,r3793.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "醫學系",
+"url": "https://medicine.ncku.edu.tw/p/406-1152-276185,r3793.php?Lang=zh-tw",
+"title": "【轉知】旅外研究經驗分享: 跨越國界的研究探索之旅 (英文講座)",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": null,
+"date": "2026-12-10",
+"start": [
+12,
+0
+],
+"end": [
+14,
+0
+],
+"tags": [
+"需報名"
+],
+"notes": [
+"報名：…復校區學生活動中心B1) 揪好友一起報名去 Sign-up Now 👉 ht…"
+],
+"found": "2027-01-01",
+"pub": "2024-12-03",
+"v": 2
+},
+"https://ot.ncku.edu.tw/p/406-1115-256883,r668.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "職能治療學系",
+"url": "https://ot.ncku.edu.tw/p/406-1115-256883,r668.php?Lang=zh-tw",
+"title": "[演講公告] 新聘兼任助理教授公開演講",
+"topic": "Occupational Evaluation of Community-Based Psychiatric Rehabilitation Outcomes in Individuals with Severe Mental Illnesses: A Ten-Year Retrospective Study",
+"speaker": null,
+"place": "職能治療學系會議室",
+"time_raw": "8/28(一)9:00-10:00",
+"date": "2028-08-28",
+"start": [
+9,
+0
+],
+"end": [
+10,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2027-01-01",
+"pub": null,
+"v": 2
+},
+"https://ot.ncku.edu.tw/p/406-1115-255174,r668.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "職能治療學系",
+"url": "https://ot.ncku.edu.tw/p/406-1115-255174,r668.php?Lang=zh-tw",
+"title": "國際交流演講--溫珮珊副教授 [改為6/27 9:00am]",
+"topic": null,
+"speaker": "溫珮珊副教授 Pey-Shan Wen, MHS, PhD, OTR/L Associate Prof., Department of Occupational Therapy, Georgia State University, USA",
+"place": null,
+"time_raw": "6月26日（一）09:00 - 10:00 am Taipei time (GMT +8)",
+"date": "2028-06-26",
+"start": [
+9,
+0
+],
+"end": [
+10,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2027-01-01",
+"pub": null,
+"v": 2
+},
+"https://ot.ncku.edu.tw/p/406-1115-256883,r3109.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "職能治療學系",
+"url": "https://ot.ncku.edu.tw/p/406-1115-256883,r3109.php?Lang=zh-tw",
+"title": "[演講公告] 新聘兼任助理教授公開演講",
+"topic": "Occupational Evaluation of Community-Based Psychiatric Rehabilitation Outcomes in Individuals with Severe Mental Illnesses: A Ten-Year Retrospective Study",
+"speaker": null,
+"place": "職能治療學系會議室",
+"time_raw": "8/28(一)9:00-10:00",
+"date": "2028-08-28",
+"start": [
+9,
+0
+],
+"end": [
+10,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2027-01-01",
+"pub": null,
+"v": 2
+},
+"https://ot.ncku.edu.tw/p/406-1115-256883,r3110.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "職能治療學系",
+"url": "https://ot.ncku.edu.tw/p/406-1115-256883,r3110.php?Lang=zh-tw",
+"title": "[演講公告] 新聘兼任助理教授公開演講",
+"topic": "Occupational Evaluation of Community-Based Psychiatric Rehabilitation Outcomes in Individuals with Severe Mental Illnesses: A Ten-Year Retrospective Study",
+"speaker": null,
+"place": "職能治療學系會議室",
+"time_raw": "8/28(一)9:00-10:00",
+"date": "2028-08-28",
+"start": [
+9,
+0
+],
+"end": [
+10,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2027-01-01",
+"pub": null,
+"v": 2
+},
+"https://ot.ncku.edu.tw/p/406-1115-255174,r3110.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "職能治療學系",
+"url": "https://ot.ncku.edu.tw/p/406-1115-255174,r3110.php?Lang=zh-tw",
+"title": "國際交流演講--溫珮珊副教授 [改為6/27 9:00am]",
+"topic": null,
+"speaker": "溫珮珊副教授 Pey-Shan Wen, MHS, PhD, OTR/L Associate Prof., Department of Occupational Therapy, Georgia State University, USA",
+"place": null,
+"time_raw": "6月26日（一）09:00 - 10:00 am Taipei time (GMT +8)",
+"date": "2028-06-26",
+"start": [
+9,
+0
+],
+"end": [
+10,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2027-01-01",
+"pub": null,
+"v": 2
+},
+"https://ibms.ncku.edu.tw/p/406-1196-287157,r3185.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "基礎醫學研究所",
+"url": "https://ibms.ncku.edu.tw/p/406-1196-287157,r3185.php?Lang=zh-tw",
+"title": "【討論會 Faculty Seminar】114-1 教師研究討論會 Faculty Seminar on Friday, 2025 Fall semester",
+"topic": null,
+"speaker": null,
+"place": "4F, Conferenc Room (Large)",
+"time_raw": "8:00-9:00 AM, Friday",
+"date": "2026-10-17",
+"start": [
+8,
+0
+],
+"end": [
+9,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2027-01-01",
+"pub": null,
+"v": 2
+},
+"https://ibms.ncku.edu.tw/p/406-1196-279177,r3185.php?Lang=zh-tw": {
+"lecture": true,
+"unit": "基礎醫學研究所",
+"url": "https://ibms.ncku.edu.tw/p/406-1196-279177,r3185.php?Lang=zh-tw",
+"title": "【討論會 Faculty Seminar】113-2 教師研究討論會 Faculty Seminar on Friday, 2025 Spring semester",
+"topic": null,
+"speaker": null,
+"place": null,
+"time_raw": "8:00-9:00 AM, Friday / Place: 4F, Conferenc Room (I)",
+"date": "2027-03-21",
+"start": [
+8,
+0
+],
+"end": [
+9,
+0
+],
+"tags": [
+"未註明"
+],
+"notes": [],
+"found": "2027-01-01",
+"pub": null,
+"v": 2
 }
 }
