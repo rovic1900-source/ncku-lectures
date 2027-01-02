@@ -5450,32 +5450,6 @@
 "https://web.inhmm.ncku.edu.tw/?m=202209": {
 "lecture": false
 },
-"https://www.law.ncku.edu.tw/news_detail.asp?pid=&nid=920": {
-"lecture": true,
-"unit": "法律學系",
-"url": "https://www.law.ncku.edu.tw/news_detail.asp?pid=&nid=920",
-"title": "歡迎參加成大法律學系115學年度【 新生座談會 】",
-"topic": null,
-"speaker": null,
-"place": null,
-"time_raw": null,
-"date": "2026-09-03",
-"start": [
-23,
-59
-],
-"end": null,
-"tags": [
-"開放",
-"需報名"
-],
-"notes": [
-"報名：…59前完成報名，以利餐點統計。 👉 報名連結：https://forms.gle…"
-],
-"found": "2026-11-03",
-"pub": null,
-"v": 2
-},
 "https://csi.ee.ncku.edu.tw/index.php": {
 "lecture": false
 },
@@ -16940,32 +16914,6 @@
 },
 "https://css.ncku.edu.tw/p/406-1227-294488,r3972.php?Lang=zh-tw": {
 "lecture": false
-},
-"https://www.law.ncku.edu.tw/news_detail.asp?nid=920": {
-"lecture": true,
-"unit": "法律學系",
-"url": "https://www.law.ncku.edu.tw/news_detail.asp?nid=920",
-"title": "歡迎參加成大法律學系115學年度【 新生座談會 】",
-"topic": null,
-"speaker": null,
-"place": null,
-"time_raw": null,
-"date": "2026-09-03",
-"start": [
-23,
-59
-],
-"end": null,
-"tags": [
-"開放",
-"需報名"
-],
-"notes": [
-"報名：…59前完成報名，以利餐點統計。 👉 報名連結：https://forms.gle…"
-],
-"found": "2026-11-03",
-"pub": null,
-"v": 2
 },
 "https://eecs.ncku.edu.tw/p/403-1020-2501-1.php?Lang=zh-tw": {
 "lecture": false
@@ -42725,6 +42673,9 @@
 "lecture": false
 },
 "https://pehl.ncku.edu.tw/p/412-1136-33372.php?Lang=zh-tw": {
+"lecture": false
+},
+"https://tcm.ncku.edu.tw/p/412-1172-33186.php?Lang=zh-tw": {
 "lecture": false
 }
 }
